@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Citation Network Visualizer | Phonon Database Paper</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- D3.js v7 CDN with fallback -->
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body class="dark-theme">
+  <header class="app-header">
+    <div class="header-left">
+      <h1 class="logo">PhononCiteNet</h1>
+      <span class="badge">ChemRxiv 2026 Preprint</span>
+    </div>
+    <div class="header-center">
+      <div class="view-switch">
+        <button id="btn-force" class="active">Force Network (Connected Papers)</button>
+        <button id="btn-timeline">Chronological (Litmaps)</button>
+      </div>
+    </div>
+    <div class="header-right">
+      <input type="text" id="search-input" placeholder="Search author, title, topic...">
+      <button id="btn-export-svg" title="Export SVG">Export SVG</button>
+      <button id="btn-reset" title="Reset View">Reset</button>
+    </div>
+  </header>
+
+  <main class="main-container">
+    <div class="viz-wrapper">
+      <svg id="viz-svg"></svg>
+      <div class="legend-panel" id="legend-panel"></div>
+      <div class="controls-overlay">
+        <label><input type="checkbox" id="chk-coupling" checked> Bibliographic Coupling</label>
+        <label><input type="checkbox" id="chk-direct" checked> Direct Inter-Citations</label>
+        <div class="slider-row">
+          <span>Min Year: <b id="lbl-year">1960</b></span>
+          <input type="range" id="slider-year" min="1960" max="2026" value="1960">
+        </div>
+      </div>
+    </div>
+
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-empty-state" id="sidebar-empty">
+        <p>Click on any paper node to inspect its citation relationships, references, and external metadata.</p>
+      </div>
+      <div class="sidebar-content hidden" id="sidebar-content">
+        <button class="close-btn" id="btn-close-sidebar">&times;</button>
+        <div class="paper-hop-badge" id="paper-hop">Hop 1 Reference</div>
+        <h2 id="paper-title">Paper Title</h2>
+        <div class="meta-row">
+          <span id="paper-authors" class="authors"></span>
+          <span id="paper-venue" class="venue"></span>
+          <span id="paper-year" class="year"></span>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-val" id="paper-cites">0</div>
+            <div class="stat-lbl">Global Citations</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-val" id="paper-degree">0</div>
+            <div class="stat-lbl">Network Connections</div>
+          </div>
+        </div>
+        <div class="actions-row">
+          <a id="link-doi" href="#" target="_blank" class="btn-link">View DOI / Publisher</a>
+          <a id="link-scholar" href="#" target="_blank" class="btn-link secondary">Google Scholar</a>
+        </div>
+        <div class="relations-section">
+          <h3>Connected in this Graph</h3>
+          <ul id="relations-list"></ul>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <script src="js/sidebar.js"></script>
+  <script src="js/network_view.js"></script>
+  <script src="js/timeline_view.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
