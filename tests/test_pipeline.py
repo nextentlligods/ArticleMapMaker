@@ -1,10 +1,10 @@
 import os
 import pytest
-from run_pipeline import run_entire_pipeline
+from run_pipeline import run_entire_pipeline, resolve_pdf_path
 
 def test_pipeline_dry_run():
-    # Dry run should verify presence of source PDF and script targets
-    pdf_path = "A High-Throughput ab initio Database of Harmonic Phonon Properties for Inorganic Crystals.pdf"
-    assert os.path.exists(pdf_path)
-    res = run_entire_pipeline(dry_run=True)
+    resolved = resolve_pdf_path()
+    if not os.path.exists(resolved):
+        pytest.skip("Source PDF not found in workspace or sibling directory")
+    res = run_entire_pipeline(pdf_path=resolved, dry_run=True)
     assert res is True

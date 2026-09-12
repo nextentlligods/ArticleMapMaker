@@ -18,7 +18,11 @@ def test_parse_reference_entry():
 def test_extract_references_from_pdf():
     pdf_path = "A High-Throughput ab initio Database of Harmonic Phonon Properties for Inorganic Crystals.pdf"
     if not os.path.exists(pdf_path):
-        pytest.skip("PDF file not present in workspace")
+        alt = os.path.join("..", "任务", "A - Strongly Relative", pdf_path)
+        if os.path.exists(alt):
+            pdf_path = alt
+        else:
+            pytest.skip("PDF file not present in workspace or sibling folder")
     refs = extract_references_from_pdf(pdf_path)
     assert len(refs) == 79
     assert refs[0]["ref_id"] == 1

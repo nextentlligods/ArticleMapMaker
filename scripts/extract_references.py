@@ -74,8 +74,16 @@ def extract_references_from_pdf(pdf_path: str) -> List[Dict[str, Any]]:
     result = [dedup[k] for k in sorted(dedup.keys())]
     return result
 
-def main():
-    pdf_path = "A High-Throughput ab initio Database of Harmonic Phonon Properties for Inorganic Crystals.pdf"
+def main(pdf_path: Optional[str] = None):
+    if not pdf_path:
+        default_name = "A High-Throughput ab initio Database of Harmonic Phonon Properties for Inorganic Crystals.pdf"
+        if os.path.exists(default_name):
+            pdf_path = default_name
+        elif os.path.exists(os.path.join("..", "任务", "A - Strongly Relative", default_name)):
+            pdf_path = os.path.join("..", "任务", "A - Strongly Relative", default_name)
+        else:
+            pdf_path = default_name
+
     os.makedirs("data", exist_ok=True)
     out_file = "data/references.json"
     refs = extract_references_from_pdf(pdf_path)

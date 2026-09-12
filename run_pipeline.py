@@ -14,17 +14,42 @@ if sys.stdout.encoding != 'utf-8':
     except Exception:
         pass
 
-def run_entire_pipeline(dry_run: bool = False, skip_enrich: bool = False) -> bool:
-    pdf_file = "A High-Throughput ab initio Database of Harmonic Phonon Properties for Inorganic Crystals.pdf"
-    if not os.path.exists(pdf_file):
-        print(f"Error: Source PDF '{pdf_file}' not found.")
+def resolve_pdf_path(pdf_path: str = None) -> str:
+    if pdf_path and os.path.exists(pdf_path):
+        return pdf_path
+
+    default_name = "A High-Throughput ab initio Database of Harmonic Phonon Properties for Inorganic Crystals.pdf"
+    if pdf_path:
+        # Check relative to sibling folder
+        alt = os.path.join("..", "任务", "A - Strongly Relative", pdf_path)
+        if os.path.exists(alt):
+            return alt
+
+    if os.path.exists(default_name):
+        return default_name
+
+    sibling_default = os.path.join("..", "任务", "A - Strongly Relative", default_name)
+    if os.path.exists(sibling_default):
+        return sibling_default
+
+    # Fallback to any PDF in current directory
+    pdfs = [f for f in os.listdir(".") if f.endswith(".pdf")]
+    if pdfs:
+        return pdfs[0]
+
+    return default_name
+
+def run_entire_pipeline(pdf_path: str = None, dry_run: bool = False, skip_enrich: bool = False) -> bool:
+    resolved_pdf = resolve_pdf_path(pdf_path)
+    if not os.path.exists(resolved_pdf):
+        print(f"Error: Source PDF '{resolved_pdf}' not found. Please pass --pdf <path_to_pdf>")
         return False
 
     if dry_run:
         return True
 
-    print(">>> Stage 1: Extracting references from PDF...")
-    extract_main()
+    print(f">>> Stage 1: Extracting references from PDF: {resolved_pdf}...")
+    extract_main(pdf_path=resolved_pdf)
 
     if not skip_enrich:
         print(">>> Stage 2: Enriching metadata via academic APIs (OpenAlex)...")
@@ -56,8 +81,9 @@ def start_server(port: int = 8000):
             print("\nServer stopped.")
 
 def main():
-    parser = argparse.ArgumentParser(description="Citation Network Pipeline Runner")
+    parser = argparse.ArgumentParser(description="Citation Network Pipeline Runner (ArticleMapMaker)")
     parser.add_argument("--all", action="store_true", help="Run full pipeline and start web server")
+    parser.add_argument("--pdf", type=str, default=None, help="Path to academic PDF paper")
     parser.add_argument("--extract", action="store_true", help="Extract references from PDF")
     parser.add_argument("--enrich", action="store_true", help="Enrich metadata via APIs")
     parser.add_argument("--graph", action="store_true", help="Build network graph")
@@ -68,13 +94,14 @@ def main():
     args = parser.parse_args()
 
     if len(sys.argv) == 1 or args.all:
-        success = run_entire_pipeline(skip_enrich=args.skip_enrich)
+        success = run_entire_pipeline(pdf_path=args.pdf, skip_enrich=args.skip_enrich)
         if success:
             start_server(args.port)
         return
 
     if args.extract:
-        extract_main()
+        resolved = resolve_pdf_path(args.pdf)
+        extract_main(pdf_path=resolved)
     if args.enrich:
         enrich_main()
     if args.graph:
