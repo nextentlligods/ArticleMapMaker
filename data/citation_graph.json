@@ -1,0 +1,4926 @@
+{
+  "nodes": [
+    {
+      "id": "seed",
+      "label": "Seed: Harmonic Phonon Database (2026)",
+      "title": "A High-Throughput ab initio Database of Harmonic Phonon Properties for Inorganic Crystals",
+      "authors": "H. Sahasrabuddhe, J. Zheng, C. Lin, A. Kaplan, T. Mathis, P. Huck, G. Petretto, J. George, N. Marzari, K. Persson, G. Hautier, A. Jain",
+      "venue": "ChemRxiv Preprint",
+      "year": 2026,
+      "citations": 0,
+      "hop": 0,
+      "doi": "10.26434/chemrxiv.15004632/v1",
+      "degree": 79,
+      "pagerank": 0.097,
+      "cluster": 0
+    },
+    {
+      "id": "ref_1",
+      "ref_id": 1,
+      "label": "[1] He Y (2014)",
+      "title": "Perovskites for Solar Thermoelectric Applications: A First Principle Study of CH3NH3AI3(A = Pb and Sn)",
+      "authors": "He Y, Galli G",
+      "venue": "Chemistry of Materials",
+      "year": 2014,
+      "citations": 359,
+      "openalex_id": "https://openalex.org/W2317859726",
+      "doi": "https://doi.org/10.1021/cm5026766",
+      "concepts": [
+        "Thermoelectric effect",
+        "Perovskite (structure)",
+        "Materials science",
+        "Thermoelectric materials",
+        "Figure of merit"
+      ],
+      "hop": 1,
+      "degree": 3,
+      "pagerank": 0.0055,
+      "cluster": 2
+    },
+    {
+      "id": "ref_2",
+      "ref_id": 2,
+      "label": "[2] Eliashberg G (1960)",
+      "title": "Interactions between electrons and lattice vibrations in a superconductor",
+      "authors": "Eliashberg G",
+      "venue": "Sov Phys JETP",
+      "year": 1960,
+      "citations": 378,
+      "openalex_id": "https://openalex.org/W2005774952",
+      "doi": null,
+      "concepts": [
+        "Lattice vibration",
+        "Superconductivity",
+        "Electron",
+        "Condensed matter physics",
+        "Solid-state physics"
+      ],
+      "hop": 1,
+      "degree": 1,
+      "pagerank": 0.0029,
+      "cluster": 1
+    },
+    {
+      "id": "ref_3",
+      "ref_id": 3,
+      "label": "[3] Eliashberg G (2019)",
+      "title": "Quantum supremacy using a programmable superconducting processor",
+      "authors": "Eliashberg G",
+      "venue": "Sov Phys JETP",
+      "year": 2019,
+      "citations": 7190,
+      "openalex_id": "https://openalex.org/W2982169647",
+      "doi": "https://doi.org/10.1038/s41586-019-1666-5",
+      "concepts": [
+        "Quantum computer",
+        "Quantum",
+        "Realization (probability)",
+        "Computer science",
+        "Dimension (graph theory)"
+      ],
+      "hop": 1,
+      "degree": 1,
+      "pagerank": 0.0029,
+      "cluster": 1
+    },
+    {
+      "id": "ref_4",
+      "ref_id": 4,
+      "label": "[4] WangM (2016)",
+      "title": "Anisotropicandultralowphononthermaltransportinorganic–inorganic hybrid perovskites: atomistic insights into solar cell thermal management and thermoelectric energy conversion efficiency",
+      "authors": "WangM,LinS",
+      "venue": "Advanced Functional Materials",
+      "year": 2016,
+      "citations": 15,
+      "openalex_id": "ref_4",
+      "doi": null,
+      "concepts": [
+        "Phonons",
+        "Computational Physics"
+      ],
+      "hop": 1,
+      "degree": 1,
+      "pagerank": 0.0029,
+      "cluster": 1
+    },
+    {
+      "id": "ref_5",
+      "ref_id": 5,
+      "label": "[5] Dove MT (1997)",
+      "title": "Theory of displacive phase transitions in minerals",
+      "authors": "Dove MT",
+      "venue": "American Mineralogist",
+      "year": 1997,
+      "citations": 341,
+      "openalex_id": "https://openalex.org/W2103805723",
+      "doi": "https://doi.org/10.2138/am-1997-3-401",
+      "concepts": [
+        "Phase (matter)",
+        "Phase transition",
+        "Materials science",
+        "Thermodynamics",
+        "Geology"
+      ],
+      "hop": 1,
+      "degree": 1,
+      "pagerank": 0.0029,
+      "cluster": 1
+    },
+    {
+      "id": "ref_6",
+      "ref_id": 6,
+      "label": "[6] Alkauskas A (2014)",
+      "title": "First-principles theory of the luminescence lineshape for the triplet transition in diamond NV centres",
+      "authors": "Alkauskas A, Buckley BB, Awschalom DD, Van de Walle CG",
+      "venue": "New Journal of Physics",
+      "year": 2014,
+      "citations": 334,
+      "openalex_id": "https://openalex.org/W2078133886",
+      "doi": "https://doi.org/10.1088/1367-2630/16/7/073026",
+      "concepts": [
+        "Physics",
+        "Diamond",
+        "Phonon",
+        "Luminescence",
+        "Condensed matter physics"
+      ],
+      "hop": 1,
+      "degree": 5,
+      "pagerank": 0.008,
+      "cluster": 3
+    },
+    {
+      "id": "ref_7",
+      "ref_id": 7,
+      "label": "[7] Qian X (2021)",
+      "title": "Phonon-engineered extreme thermal conductivity materials",
+      "authors": "Qian X, Zhou J, Chen G",
+      "venue": "Nature Materials",
+      "year": 2021,
+      "citations": 825,
+      "openalex_id": "https://openalex.org/W3135349239",
+      "doi": "https://doi.org/10.1038/s41563-021-00918-3",
+      "concepts": [
+        "Thermal conductivity",
+        "Phonon",
+        "Materials science",
+        "Thermal",
+        "Conductivity"
+      ],
+      "hop": 1,
+      "degree": 4,
+      "pagerank": 0.0085,
+      "cluster": 1
+    },
+    {
+      "id": "ref_8",
+      "ref_id": 8,
+      "label": "[8] Zheng J (2022)",
+      "title": "Anharmonicity-induced phonon hardening and phonon transport enhancement in crystalline perovskite BaZrO 3",
+      "authors": "Zheng J, Shi D, Yang Y, Lin C, Huang H, Guo R, et al",
+      "venue": "Physical Review B",
+      "year": 2022,
+      "citations": 97,
+      "openalex_id": "https://openalex.org/W4282033378",
+      "doi": "https://doi.org/10.1103/physrevb.105.224303",
+      "concepts": [
+        "Anharmonicity",
+        "Phonon",
+        "Condensed matter physics",
+        "Scattering",
+        "Physics"
+      ],
+      "hop": 1,
+      "degree": 17,
+      "pagerank": 0.0161,
+      "cluster": 2
+    },
+    {
+      "id": "ref_9",
+      "ref_id": 9,
+      "label": "[9] Shen X (2025)",
+      "title": "Accelerated discovery of crystalline materials with record ultralow lattice thermal conductivity via a universal descriptor",
+      "authors": "Shen X, Zheng J, Koza MM, Levinsky P, Hejtmanek J, Boullay P, et al",
+      "venue": "Nature Communications",
+      "year": 2025,
+      "citations": 8,
+      "openalex_id": "https://openalex.org/W4417436221",
+      "doi": "https://doi.org/10.1038/s41467-025-67333-z",
+      "concepts": [
+        "Thermal conductivity",
+        "Thermoelectric materials",
+        "Materials science",
+        "Phonon",
+        "Inelastic neutron scattering"
+      ],
+      "hop": 1,
+      "degree": 20,
+      "pagerank": 0.0161,
+      "cluster": 2
+    },
+    {
+      "id": "ref_10",
+      "ref_id": 10,
+      "label": "[10] He J (2017)",
+      "title": "Advances in thermoelectric materials research: Looking back and moving forward",
+      "authors": "He J, Tritt TM",
+      "venue": "Science",
+      "year": 2017,
+      "citations": 2770,
+      "openalex_id": "https://openalex.org/W2757598758",
+      "doi": "https://doi.org/10.1126/science.aak9997",
+      "concepts": [
+        "Thermoelectric materials",
+        "Thermoelectric effect",
+        "Engineering physics",
+        "Renewable energy",
+        "Nanotechnology"
+      ],
+      "hop": 1,
+      "degree": 1,
+      "pagerank": 0.0029,
+      "cluster": 1
+    },
+    {
+      "id": "ref_11",
+      "ref_id": 11,
+      "label": "[11] IslamMM (2025)",
+      "title": "Diffuson-DrivenLattice Thermal Conductivity in Zintl Arsenides: Disrupting Mass-Thermal Conductivity Relation for High Thermoelectric Performance",
+      "authors": "IslamMM,ZhengJ,PikeA,StarKE,BuxSK,HautierG,etal",
+      "venue": "Journal of the American Chemical Society",
+      "year": 2025,
+      "citations": 15,
+      "openalex_id": "ref_11",
+      "doi": null,
+      "concepts": [
+        "Phonons",
+        "Computational Physics"
+      ],
+      "hop": 1,
+      "degree": 1,
+      "pagerank": 0.0029,
+      "cluster": 1
+    },
+    {
+      "id": "ref_12",
+      "ref_id": 12,
+      "label": "[12] Wong HSP (2010)",
+      "title": "Phase Change Memory",
+      "authors": "Wong HSP, Raoux S, Kim S, Liang J, Reifenberg JP, Rajendran B, et al",
+      "venue": "Proceedings of the IEEE",
+      "year": 2010,
+      "citations": 1802,
+      "openalex_id": "https://openalex.org/W2526202524",
+      "doi": "https://doi.org/10.1109/jproc.2010.2070050",
+      "concepts": [
+        "Phase-change memory",
+        "Reliability (semiconductor)",
+        "Scalability",
+        "Phase-change material",
+        "Scaling"
+      ],
+      "hop": 1,
+      "degree": 2,
+      "pagerank": 0.0032,
+      "cluster": 1
+    },
+    {
+      "id": "ref_13",
+      "ref_id": 13,
+      "label": "[13] Burr GW (2010)",
+      "title": "Phase change memory technology",
+      "authors": "Burr GW, Breitwisch MJ, Franceschini M, Garetto D, Gopalakrishnan K, Jackson B, et al",
+      "venue": "Journal of Vacuum Science & Technology B",
+      "year": 2010,
+      "citations": 899,
+      "openalex_id": "https://openalex.org/W2078260102",
+      "doi": "https://doi.org/10.1116/1.3301579",
+      "concepts": [
+        "Phase-change memory",
+        "Materials science",
+        "Resistive random-access memory",
+        "Non-volatile memory",
+        "Scalability"
+      ],
+      "hop": 1,
+      "degree": 2,
+      "pagerank": 0.0032,
+      "cluster": 1
+    },
+    {
+      "id": "ref_14",
+      "ref_id": 14,
+      "label": "[14] Pop E (2010)",
+      "title": "Energy dissipation and transport in nanoscale devices",
+      "authors": "Pop E",
+      "venue": "Nano Research",
+      "year": 2010,
+      "citations": 1155,
+      "openalex_id": "https://openalex.org/W2116768756",
+      "doi": "https://doi.org/10.1007/s12274-010-1019-z",
+      "concepts": [
+        "Dissipation",
+        "Nanoscopic scale",
+        "Materials science",
+        "Nanoelectronics",
+        "Nanotechnology"
+      ],
+      "hop": 1,
+      "degree": 1,
+      "pagerank": 0.0029,
+      "cluster": 1
+    },
+    {
+      "id": "ref_15",
+      "ref_id": 15,
+      "label": "[15] Clarke DR (2005)",
+      "title": "Thermal barrier coating materials",
+      "authors": "Clarke DR, Phillpot SR",
+      "venue": "Materials today",
+      "year": 2005,
+      "citations": 1168,
+      "openalex_id": "https://openalex.org/W2053325473",
+      "doi": "https://doi.org/10.1016/s1369-7021(05)70934-2",
+      "concepts": [
+        "Thermal barrier coating",
+        "Yttria-stabilized zirconia",
+        "Materials science",
+        "Coating",
+        "Cubic zirconia"
+      ],
+      "hop": 1,
+      "degree": 2,
+      "pagerank": 0.005,
+      "cluster": 1
+    },
+    {
+      "id": "ref_16",
+      "ref_id": 16,
+      "label": "[16] Scalapino DJ (2018)",
+      "title": "The Electron-Phonon Interaction and Strong-Coupling Superconductors",
+      "authors": "Scalapino DJ",
+      "venue": "In: Superconductivity",
+      "year": 2018,
+      "citations": 44,
+      "openalex_id": "https://openalex.org/W77285567",
+      "doi": "https://doi.org/10.1201/9780203737965-10",
+      "concepts": [
+        "Superconductivity",
+        "Condensed matter physics",
+        "Phonon",
+        "Electron",
+        "Quantum tunnelling"
+      ],
+      "hop": 1,
+      "degree": 1,
+      "pagerank": 0.0029,
+      "cluster": 1
+    },
+    {
+      "id": "ref_17",
+      "ref_id": 17,
+      "label": "[17] Markov M (2021)",
+      "title": "Ferroelectricity and multiferroicity in anti–Ruddlesden–Popper structures",
+      "authors": "Markov M, Alaerts L, Miranda HPC, Petretto G, Chen W, George J, et al",
+      "venue": "Proceedings of the National Academy of Sciences",
+      "year": 2021,
+      "citations": 2,
+      "openalex_id": "https://openalex.org/W3101438114",
+      "doi": "https://doi.org/10.1073/pnas.2026020118",
+      "concepts": [
+        "Ferroelectricity",
+        "Condensed matter physics",
+        "Materials science",
+        "Polar",
+        "Multiferroics"
+      ],
+      "hop": 1,
+      "degree": 3,
+      "pagerank": 0.0056,
+      "cluster": 1
+    },
+    {
+      "id": "ref_18",
+      "ref_id": 18,
+      "label": "[18] ShinD (2022)",
+      "title": "Ferroelectric, quantum paraelectric, or paraelectric? Calculating the evolution from BaTiO3 to SrTiO3 to KTaO3 using a single-particle quantum mechanical description of the ions",
+      "authors": "ShinD,LatiniS,Scha¨ferC,SatoSA,DeGiovanniniU,Hu¨benerH,etal",
+      "venue": "Physical Review B",
+      "year": 2022,
+      "citations": 33,
+      "openalex_id": "https://openalex.org/W4285023674",
+      "doi": "https://doi.org/10.1103/physrevresearch.4.033020",
+      "concepts": [
+        "Dielectric",
+        "Ferroelectricity",
+        "Density functional theory",
+        "Perturbation theory (quantum mechanics)",
+        "Quantum"
+      ],
+      "hop": 1,
+      "degree": 1,
+      "pagerank": 0.0029,
+      "cluster": 1
+    },
+    {
+      "id": "ref_19",
+      "ref_id": 19,
+      "label": "[19] Yue S (2020)",
+      "title": "Phonon softening near topological phase transitions",
+      "authors": "Yue S, Deng B, Liu Y, Quan Y, Yang R, Liao B",
+      "venue": "Physical Review B",
+      "year": 2020,
+      "citations": 23,
+      "openalex_id": "https://openalex.org/W3116800649",
+      "doi": "https://doi.org/10.1103/physrevb.102.235428",
+      "concepts": [
+        "Phonon",
+        "Condensed matter physics",
+        "Phase transition",
+        "Band gap",
+        "Topology (electrical circuits)"
+      ],
+      "hop": 1,
+      "degree": 6,
+      "pagerank": 0.007,
+      "cluster": 3
+    },
+    {
+      "id": "ref_20",
+      "ref_id": 20,
+      "label": "[20] Fultz B (2009)",
+      "title": "Vibrational thermodynamics of materials",
+      "authors": "Fultz B",
+      "venue": "Progress in Materials Science",
+      "year": 2009,
+      "citations": 693,
+      "openalex_id": "https://openalex.org/W1965127276",
+      "doi": "https://doi.org/10.1016/j.pmatsci.2009.05.002",
+      "concepts": [
+        "Thermodynamics",
+        "Phonon",
+        "Materials science",
+        "Inelastic neutron scattering",
+        "Alloy"
+      ],
+      "hop": 1,
+      "degree": 6,
+      "pagerank": 0.0099,
+      "cluster": 2
+    },
+    {
+      "id": "ref_21",
+      "ref_id": 21,
+      "label": "[21] VineyardGH (1957)",
+      "title": "Frequencyfactorsandisotopeeffectsinsolidstaterateprocesses",
+      "authors": "VineyardGH",
+      "venue": "Journal of Physics and Chemistry of Solids",
+      "year": 1957,
+      "citations": 15,
+      "openalex_id": "ref_21",
+      "doi": null,
+      "concepts": [
+        "Phonons",
+        "Computational Physics"
+      ],
+      "hop": 1,
+      "degree": 1,
+      "pagerank": 0.0029,
+      "cluster": 1
+    },
+    {
+      "id": "ref_22",
+      "ref_id": 22,
+      "label": "[22] Bartel CJ (2022)",
+      "title": "Review of computational approaches to predict the thermodynamic stability of inorganic solids",
+      "authors": "Bartel CJ",
+      "venue": "Journal of Materials Science",
+      "year": 2022,
+      "citations": 198,
+      "openalex_id": "https://openalex.org/W4210385306",
+      "doi": "https://doi.org/10.1007/s10853-022-06915-4",
+      "concepts": [
+        "Stability (learning theory)",
+        "Context (archaeology)",
+        "Chemical stability",
+        "Decomposition",
+        "Solid mechanics"
+      ],
+      "hop": 1,
+      "degree": 8,
+      "pagerank": 0.0127,
+      "cluster": 1
+    },
+    {
+      "id": "ref_23",
+      "ref_id": 23,
+      "label": "[23] Petretto G (2018)",
+      "title": "High-throughput density-functional perturbation theory phonons for inorganic materials",
+      "authors": "Petretto G, Dwaraknath S, PC Miranda H, Winston D, Giantomassi M, Van Setten MJ, et al",
+      "venue": "Scientific data",
+      "year": 2018,
+      "citations": 10,
+      "openalex_id": "https://openalex.org/W2783134407",
+      "doi": "https://doi.org/10.1038/sdata.2018.65",
+      "concepts": [
+        "Phonon",
+        "Density functional theory",
+        "Perturbation theory (quantum mechanics)",
+        "Throughput",
+        "Perturbation (astronomy)"
+      ],
+      "hop": 1,
+      "degree": 11,
+      "pagerank": 0.0142,
+      "cluster": 1
+    },
+    {
+      "id": "ref_24",
+      "ref_id": 24,
+      "label": "[24] Baroni S (2001)",
+      "title": "Phonons and related crystal properties from density-functional perturbation theory",
+      "authors": "Baroni S, De Gironcoli S, Dal Corso A, Giannozzi P",
+      "venue": "Reviews of modern Physics",
+      "year": 2001,
+      "citations": 10051,
+      "openalex_id": "https://openalex.org/W1550186202",
+      "doi": "https://doi.org/10.1103/revmodphys.73.515",
+      "concepts": [
+        "Physics",
+        "Phonon",
+        "Perturbation (astronomy)",
+        "Perturbation theory (quantum mechanics)",
+        "Lattice (music)"
+      ],
+      "hop": 1,
+      "degree": 18,
+      "pagerank": 0.0255,
+      "cluster": 2
+    },
+    {
+      "id": "ref_25",
+      "ref_id": 25,
+      "label": "[25] Togo A (2022)",
+      "title": "First-principles Phonon Calculations with Phonopy and Phono3py",
+      "authors": "Togo A",
+      "venue": "Journal of the Physical Society of Japan",
+      "year": 2022,
+      "citations": 1795,
+      "openalex_id": "https://openalex.org/W4310714033",
+      "doi": "https://doi.org/10.7566/jpsj.92.012001",
+      "concepts": [
+        "Phonon",
+        "Anharmonicity",
+        "Physics",
+        "Harmonic",
+        "Computer science"
+      ],
+      "hop": 1,
+      "degree": 26,
+      "pagerank": 0.0198,
+      "cluster": 2
+    },
+    {
+      "id": "ref_26",
+      "ref_id": 26,
+      "label": "[26] Ohnishi M (2026)",
+      "title": "Database and deeplearning scalability of anharmonic phonon properties by automated brute-force firstprinciples calculations",
+      "authors": "Ohnishi M, Deng T, Torres P, Xu Z, Tadano T, Zhang H, et al",
+      "venue": "npj Computational Materials",
+      "year": 2026,
+      "citations": 15,
+      "openalex_id": "ref_26",
+      "doi": null,
+      "concepts": [
+        "Phonons",
+        "Computational Physics"
+      ],
+      "hop": 1,
+      "degree": 1,
+      "pagerank": 0.0029,
+      "cluster": 1
+    },
+    {
+      "id": "ref_27",
+      "ref_id": 27,
+      "label": "[27] Li Z (2024)",
+      "title": "Unravelling ultralow thermal conductivity in perovskite Cs2AgBiBr6: dominant wave-like phonon tunnelling and strong anharmonicity",
+      "authors": "Li Z, Lee H, Wolverton C, Xia Y",
+      "venue": "arXiv preprint arXiv:250711750",
+      "year": 2024,
+      "citations": 114,
+      "openalex_id": "https://openalex.org/W4391559133",
+      "doi": "https://doi.org/10.1038/s41524-024-01211-y",
+      "concepts": [
+        "Anharmonicity",
+        "Phonon",
+        "Quantum tunnelling",
+        "Condensed matter physics",
+        "Thermal conductivity"
+      ],
+      "hop": 1,
+      "degree": 21,
+      "pagerank": 0.0175,
+      "cluster": 2
+    },
+    {
+      "id": "ref_28",
+      "ref_id": 28,
+      "label": "[28] Togo A (2023)",
+      "title": "Implementation strategies in phonopy and phono3py",
+      "authors": "Togo A, Chaput L, Tadano T, Tanaka I",
+      "venue": "Journal of Physics: Condensed Matter",
+      "year": 2023,
+      "citations": 1311,
+      "openalex_id": "https://openalex.org/W4377694431",
+      "doi": "https://doi.org/10.1088/1361-648x/acd831",
+      "concepts": [
+        "Computer science",
+        "Software",
+        "The Internet",
+        "Code (set theory)",
+        "Join (topology)"
+      ],
+      "hop": 1,
+      "degree": 10,
+      "pagerank": 0.0108,
+      "cluster": 2
+    },
+    {
+      "id": "ref_29",
+      "ref_id": 29,
+      "label": "[29] Jain A (2013)",
+      "title": "Commentary: The Materials Project: A materials genome approach to accelerating materials innovation",
+      "authors": "Jain A, Ong SP, Hautier G, Chen W, Richards WD, Dacek S, et al",
+      "venue": "APL Mater",
+      "year": 2013,
+      "citations": 13203,
+      "openalex_id": "https://openalex.org/W1992985800",
+      "doi": "https://doi.org/10.1063/1.4812323",
+      "concepts": [
+        "Materials processing",
+        "Systems engineering",
+        "Nanotechnology",
+        "Computer science",
+        "Materials science"
+      ],
+      "hop": 1,
+      "degree": 24,
+      "pagerank": 0.0346,
+      "cluster": 1
+    },
+    {
+      "id": "ref_30",
+      "ref_id": 30,
+      "label": "[30] KirklinS (2015)",
+      "title": "TheOpenQuantum Materials Database (OQMD): assessing the accuracy of DFT formation energies",
+      "authors": "KirklinS,SaalJE,MeredigB,ThompsonA,DoakJW,AykolM,etal",
+      "venue": "Npj Comput Mater",
+      "year": 2015,
+      "citations": 15,
+      "openalex_id": "ref_30",
+      "doi": null,
+      "concepts": [
+        "Phonons",
+        "Computational Physics"
+      ],
+      "hop": 1,
+      "degree": 1,
+      "pagerank": 0.0029,
+      "cluster": 1
+    },
+    {
+      "id": "ref_31",
+      "ref_id": 31,
+      "label": "[31] CurtaroloS (2015)",
+      "title": "The Open Quantum Materials Database (OQMD): assessing the accuracy of DFT formation energies",
+      "authors": "CurtaroloS,SetyawanW,WangS,XueJ,YangK,TaylorRH,etal",
+      "venue": "Comput Mater Sci",
+      "year": 2015,
+      "citations": 2452,
+      "openalex_id": "https://openalex.org/W2278970271",
+      "doi": "https://doi.org/10.1038/npjcompumats.2015.10",
+      "concepts": [
+        "Density functional theory",
+        "Database",
+        "Atom (system on chip)",
+        "Stability (learning theory)",
+        "Error bar"
+      ],
+      "hop": 1,
+      "degree": 16,
+      "pagerank": 0.0179,
+      "cluster": 1
+    },
+    {
+      "id": "ref_32",
+      "ref_id": 32,
+      "label": "[32] Gurunathan R (2023)",
+      "title": "Rapid prediction of phonon structure and properties using the atomistic line graph neural network (ALIGNN)",
+      "authors": "Gurunathan R, Choudhary K, Tavazza F",
+      "venue": "Physical Review Materials",
+      "year": 2023,
+      "citations": 33,
+      "openalex_id": "https://openalex.org/W4321783314",
+      "doi": "https://doi.org/10.1103/physrevmaterials.7.023803",
+      "concepts": [
+        "Phonon",
+        "Materials science",
+        "Density functional theory",
+        "Debye model",
+        "Heat capacity"
+      ],
+      "hop": 1,
+      "degree": 5,
+      "pagerank": 0.0072,
+      "cluster": 1
+    },
+    {
+      "id": "ref_33",
+      "ref_id": 33,
+      "label": "[33] Okabe R (2024)",
+      "title": "Virtual node graph neural network for full phonon prediction",
+      "authors": "Okabe R, Chotrattanapituk A, Boonkird A, Andrejevic N, Fu X, Jaakkola TS, et al",
+      "venue": "Nature Computational Science",
+      "year": 2024,
+      "citations": 24,
+      "openalex_id": "https://openalex.org/W4400588429",
+      "doi": "https://doi.org/10.1038/s43588-024-00661-0",
+      "concepts": [
+        "Computer science",
+        "Node (physics)",
+        "Graph",
+        "Artificial neural network",
+        "Artificial intelligence"
+      ],
+      "hop": 1,
+      "degree": 11,
+      "pagerank": 0.0098,
+      "cluster": 1
+    },
+    {
+      "id": "ref_34",
+      "ref_id": 34,
+      "label": "[34] Lee H (2025)",
+      "title": "Accelerating high-throughput phonon calculations via machine learning universal potentials",
+      "authors": "Lee H, Hegde VI, Wolverton C, Xia Y",
+      "venue": "Materials Today Physics",
+      "year": 2025,
+      "citations": 19,
+      "openalex_id": "https://openalex.org/W4408168640",
+      "doi": "https://doi.org/10.1016/j.mtphys.2025.101688",
+      "concepts": [
+        "Materials science",
+        "Throughput",
+        "Phonon",
+        "Engineering physics",
+        "Chemical physics"
+      ],
+      "hop": 1,
+      "degree": 21,
+      "pagerank": 0.0201,
+      "cluster": 1
+    },
+    {
+      "id": "ref_35",
+      "ref_id": 35,
+      "label": "[35] Batatia I (2022)",
+      "title": "MACE: Higher Order Equivariant Message Passing Neural Networks for Fast and Accurate Force Fields",
+      "authors": "Batatia I, Kovacs DP, Simm GNC, Ortner C, Csanyi G",
+      "venue": "In: Oh AH, Agarwal A, Belgrave D, Cho K, editors",
+      "year": 2022,
+      "citations": 302,
+      "openalex_id": "https://openalex.org/W4283021369",
+      "doi": "https://doi.org/10.48550/arxiv.2206.07697",
+      "concepts": [
+        "Parallelizable manifold",
+        "Scalability",
+        "Message passing",
+        "Computer science",
+        "Artificial neural network"
+      ],
+      "hop": 1,
+      "degree": 3,
+      "pagerank": 0.0056,
+      "cluster": 1
+    },
+    {
+      "id": "ref_36",
+      "ref_id": 36,
+      "label": "[36] BatatiaI (2022)",
+      "title": "BatatiaI,BatznerS,Kov´acsDP,MusaelianA,SimmGNC,DrautzR,etal..TheDesign Space of E(3)-Equivariant Atom-Centered Interatomic Potentials; 2022.",
+      "authors": "BatatiaI,BatznerS,Kov´acsDP,MusaelianA,SimmGNC,DrautzR,etal..TheDesign Space of E(3)-Equivariant Atom-Centered Interatomic Potentials; 2022.",
+      "venue": "",
+      "year": 2022,
+      "citations": 15,
+      "openalex_id": "ref_36",
+      "doi": null,
+      "concepts": [
+        "Phonons",
+        "Computational Physics"
+      ],
+      "hop": 1,
+      "degree": 1,
+      "pagerank": 0.0029,
+      "cluster": 1
+    },
+    {
+      "id": "ref_37",
+      "ref_id": 37,
+      "label": "[37] Loew A (2025)",
+      "title": "Universal machine learning interatomic potentials are ready for phonons",
+      "authors": "Loew A, Sun D, Wang HC, Botti S, Marques MA",
+      "venue": "npj Computational Materials",
+      "year": 2025,
+      "citations": 57,
+      "openalex_id": "https://openalex.org/W4411235884",
+      "doi": "https://doi.org/10.1038/s41524-025-01650-1",
+      "concepts": [
+        "Phonon",
+        "Interatomic potential",
+        "Computer science",
+        "Physics",
+        "Statistical physics"
+      ],
+      "hop": 1,
+      "degree": 17,
+      "pagerank": 0.0139,
+      "cluster": 1
+    },
+    {
+      "id": "ref_38",
+      "ref_id": 38,
+      "label": "[38] Seko A (2018)",
+      "title": "A Tutorial on Bayesian Optimization",
+      "authors": "Seko A, Togo A, Hayashi H, Tsuda K, Chaput L, Tanaka I",
+      "venue": "Physical review letters",
+      "year": 2018,
+      "citations": 374,
+      "openalex_id": "https://openalex.org/W2873705236",
+      "doi": "https://doi.org/10.48550/arxiv.1807.02811",
+      "concepts": [
+        "Bayesian optimization",
+        "Computer science",
+        "Bayesian probability",
+        "Gaussian process",
+        "Machine learning"
+      ],
+      "hop": 1,
+      "degree": 1,
+      "pagerank": 0.0029,
+      "cluster": 1
+    },
+    {
+      "id": "ref_39",
+      "ref_id": 39,
+      "label": "[39] Grandel J (2025)",
+      "title": "Fine-tuning foundation models of materials interatomic potentials with frozen transfer learning",
+      "authors": "Grandel J, Benner P, George J",
+      "venue": "arXiv preprint arXiv:260401017",
+      "year": 2025,
+      "citations": 53,
+      "openalex_id": "https://openalex.org/W4412555154",
+      "doi": "https://doi.org/10.1038/s41524-025-01727-x",
+      "concepts": [
+        "Computer science",
+        "Stability (learning theory)",
+        "Foundation (evidence)",
+        "Workflow",
+        "Scalability"
+      ],
+      "hop": 1,
+      "degree": 6,
+      "pagerank": 0.0045,
+      "cluster": 1
+    },
+    {
+      "id": "ref_40",
+      "ref_id": 40,
+      "label": "[40] Deng B (2025)",
+      "title": "Systematic softening in universal machine learning interatomic potentials",
+      "authors": "Deng B, Choi Y, Zhong P, Riebesell J, Anand S, Li Z, et al",
+      "venue": "npj Computational Materials",
+      "year": 2025,
+      "citations": 137,
+      "openalex_id": "https://openalex.org/W4406237260",
+      "doi": "https://doi.org/10.1038/s41524-024-01500-6",
+      "concepts": [
+        "Softening",
+        "Interatomic potential",
+        "Materials science",
+        "Chemical physics",
+        "Computer science"
+      ],
+      "hop": 1,
+      "degree": 14,
+      "pagerank": 0.0144,
+      "cluster": 1
+    },
+    {
+      "id": "ref_41",
+      "ref_id": 41,
+      "label": "[41] Han B (2025)",
+      "title": "Benchmarking universal machine learning interatomic potentials for rapid analysis of inelastic neutron scattering data*",
+      "authors": "Han B, Cheng Y",
+      "venue": "Machine Learning: Science and Technology",
+      "year": 2025,
+      "citations": 2,
+      "openalex_id": "https://openalex.org/W4413209961",
+      "doi": "https://doi.org/10.1088/2632-2153/adfa68",
+      "concepts": [
+        "Benchmarking",
+        "Benchmark (surveying)",
+        "Phonon",
+        "Computer science",
+        "Inelastic neutron scattering"
+      ],
+      "hop": 1,
+      "degree": 18,
+      "pagerank": 0.0171,
+      "cluster": 1
+    },
+    {
+      "id": "ref_42",
+      "ref_id": 42,
+      "label": "[42] Tibshirani R (1996)",
+      "title": "Regression Shrinkage and Selection Via the Lasso",
+      "authors": "Tibshirani R",
+      "venue": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+      "year": 1996,
+      "citations": 52829,
+      "openalex_id": "https://openalex.org/W2135046866",
+      "doi": "https://doi.org/10.1111/j.2517-6161.1996.tb02080.x",
+      "concepts": [
+        "Shrinkage",
+        "Lasso (programming language)",
+        "Selection (genetic algorithm)",
+        "Regression",
+        "Computer science"
+      ],
+      "hop": 1,
+      "degree": 2,
+      "pagerank": 0.0043,
+      "cluster": 2
+    },
+    {
+      "id": "ref_43",
+      "ref_id": 43,
+      "label": "[43] Eriksson F (2019)",
+      "title": "The Hiphive Package for the Extraction of High‐Order Force Constants by Machine Learning",
+      "authors": "Eriksson F, Fransson E, Erhart P",
+      "venue": "Advanced Theory and Simulations",
+      "year": 2019,
+      "citations": 477,
+      "openalex_id": "https://openalex.org/W2962975009",
+      "doi": "https://doi.org/10.1002/adts.201800184",
+      "concepts": [
+        "Order (exchange)",
+        "Extraction (chemistry)",
+        "Computer science",
+        "Constant (computer programming)",
+        "Chemistry"
+      ],
+      "hop": 1,
+      "degree": 22,
+      "pagerank": 0.0166,
+      "cluster": 2
+    },
+    {
+      "id": "ref_44",
+      "ref_id": 44,
+      "label": "[44] Fransson E (2020)",
+      "title": "Efficient construction of linear models in materials modeling and applications to force constant expansions",
+      "authors": "Fransson E, Eriksson F, Erhart P",
+      "venue": "npj Computational Materials",
+      "year": 2020,
+      "citations": 59,
+      "openalex_id": "https://openalex.org/W3046703877",
+      "doi": "https://doi.org/10.1038/s41524-020-00404-5",
+      "concepts": [
+        "Context (archaeology)",
+        "Feature selection",
+        "Applied mathematics",
+        "Linear regression",
+        "Convergence (economics)"
+      ],
+      "hop": 1,
+      "degree": 26,
+      "pagerank": 0.017,
+      "cluster": 2
+    },
+    {
+      "id": "ref_45",
+      "ref_id": 45,
+      "label": "[45] Zhu Z (2024)",
+      "title": "A high-throughput framework for lattice dynamics",
+      "authors": "Zhu Z, Park J, Sahasrabuddhe H, Ganose AM, Chang R, Lawson JW, et al",
+      "venue": "npj Computational Materials",
+      "year": 2024,
+      "citations": 18,
+      "openalex_id": "https://openalex.org/W4404351163",
+      "doi": "https://doi.org/10.1038/s41524-024-01437-w",
+      "concepts": [
+        "Anharmonicity",
+        "Workflow",
+        "Thermoelectric materials",
+        "Statistical physics",
+        "Phonon"
+      ],
+      "hop": 1,
+      "degree": 28,
+      "pagerank": 0.021,
+      "cluster": 2
+    },
+    {
+      "id": "ref_46",
+      "ref_id": 46,
+      "label": "[46] Zhou F (2014)",
+      "title": "Lattice Anharmonicity and Thermal Conductivity from Compressive Sensing of First-Principles Calculations",
+      "authors": "Zhou F, Nielson W, Xia Y, Ozolin¸ˇs V",
+      "venue": "Physical review letters",
+      "year": 2014,
+      "citations": 398,
+      "openalex_id": "https://openalex.org/W2083155481",
+      "doi": "https://doi.org/10.1103/physrevlett.113.185501",
+      "concepts": [
+        "Anharmonicity",
+        "Phonon",
+        "Thermal conductivity",
+        "Lattice (music)",
+        "Condensed matter physics"
+      ],
+      "hop": 1,
+      "degree": 20,
+      "pagerank": 0.0136,
+      "cluster": 2
+    },
+    {
+      "id": "ref_47",
+      "ref_id": 47,
+      "label": "[47] Lin C (2026)",
+      "title": "First-principles phonon physics using the Pheasy code",
+      "authors": "Lin C, Han J, Xu B, Marzari N",
+      "venue": "arXiv preprint arXiv:250801020",
+      "year": 2026,
+      "citations": 1,
+      "openalex_id": "https://openalex.org/W4417163141",
+      "doi": "https://doi.org/10.1038/s41524-026-02163-1",
+      "concepts": [
+        "Anharmonicity",
+        "Phonon",
+        "Lattice (music)",
+        "Statistical physics",
+        "Physics"
+      ],
+      "hop": 1,
+      "degree": 1,
+      "pagerank": 0.0029,
+      "cluster": 1
+    },
+    {
+      "id": "ref_48",
+      "ref_id": 48,
+      "label": "[48] Hohenberg P (1986)",
+      "title": "Density-functional approximation for the correlation energy of the inhomogeneous electron gas",
+      "authors": "Hohenberg P, Kohn W",
+      "venue": "Physical review",
+      "year": 1986,
+      "citations": 18859,
+      "openalex_id": "https://openalex.org/W2030687437",
+      "doi": "https://doi.org/10.1103/physrevb.33.8822",
+      "concepts": [
+        "Ion",
+        "Limit (mathematics)",
+        "Physics",
+        "Fermi gas",
+        "Correlation"
+      ],
+      "hop": 1,
+      "degree": 3,
+      "pagerank": 0.003,
+      "cluster": 2
+    },
+    {
+      "id": "ref_49",
+      "ref_id": 49,
+      "label": "[49] Kresse G (1996)",
+      "title": "Efficient iterative schemes for ab initio total-energy calculations using a plane-wave basis set",
+      "authors": "Kresse G, Furthmu¨ller J",
+      "venue": "Physical review B",
+      "year": 1996,
+      "citations": 123417,
+      "openalex_id": "https://openalex.org/W2083222334",
+      "doi": "https://doi.org/10.1103/physrevb.54.11169",
+      "concepts": [
+        "Scaling",
+        "Physics",
+        "Ab initio",
+        "Basis set",
+        "Basis (linear algebra)"
+      ],
+      "hop": 1,
+      "degree": 29,
+      "pagerank": 0.043,
+      "cluster": 1
+    },
+    {
+      "id": "ref_50",
+      "ref_id": 50,
+      "label": "[50] Bl¨ochl PE (1994)",
+      "title": "Projector augmented-wave method",
+      "authors": "Bl¨ochl PE",
+      "venue": "Physical review B",
+      "year": 1994,
+      "citations": 92976,
+      "openalex_id": "https://openalex.org/W1970127494",
+      "doi": "https://doi.org/10.1103/physrevb.50.17953",
+      "concepts": [
+        "Pseudopotential",
+        "Projector",
+        "Envelope (radar)",
+        "Plane wave",
+        "Separable space"
+      ],
+      "hop": 1,
+      "degree": 22,
+      "pagerank": 0.0305,
+      "cluster": 3
+    },
+    {
+      "id": "ref_51",
+      "ref_id": 51,
+      "label": "[51] Horton MK (2025)",
+      "title": "Accelerated data-driven materials science with the Materials Project",
+      "authors": "Horton MK, Huck P, Yang RX, Munro JM, Dwaraknath S, Ganose AM, et al",
+      "venue": "Nature Materials",
+      "year": 2025,
+      "citations": 259,
+      "openalex_id": "https://openalex.org/W4412008160",
+      "doi": "https://doi.org/10.1038/s41563-025-02272-0",
+      "concepts": [
+        "Materials science",
+        "Nanotechnology",
+        "Engineering physics",
+        "Computer science",
+        "Engineering"
+      ],
+      "hop": 1,
+      "degree": 10,
+      "pagerank": 0.0129,
+      "cluster": 1
+    },
+    {
+      "id": "ref_52",
+      "ref_id": 52,
+      "label": "[52] Perdew JP (2008)",
+      "title": "Restoring the Density-Gradient Expansion for Exchange in Solids and Surfaces",
+      "authors": "Perdew JP, Ruzsinszky A, Csonka GI, Vydrov OA, Scuseria GE, Constantin LA, et al",
+      "venue": "Physical review letters",
+      "year": 2008,
+      "citations": 12020,
+      "openalex_id": "https://openalex.org/W2016168218",
+      "doi": "https://doi.org/10.1103/physrevlett.100.136406",
+      "concepts": [
+        "Range (aeronautics)",
+        "Density gradient",
+        "Concentration gradient",
+        "Atom (system on chip)",
+        "Physics"
+      ],
+      "hop": 1,
+      "degree": 12,
+      "pagerank": 0.0162,
+      "cluster": 2
+    },
+    {
+      "id": "ref_53",
+      "ref_id": 53,
+      "label": "[53] Perdew JP (2002)",
+      "title": "Electronic excitations: density-functional versus many-body Green’s-function approaches",
+      "authors": "Perdew JP, Burke K, Wang Y",
+      "venue": "Physical review B",
+      "year": 2002,
+      "citations": 4159,
+      "openalex_id": "https://openalex.org/W2053499780",
+      "doi": "https://doi.org/10.1103/revmodphys.74.601",
+      "concepts": [
+        "Physics",
+        "Time-dependent density functional theory",
+        "GW approximation",
+        "Perturbation theory (quantum mechanics)",
+        "Density functional theory"
+      ],
+      "hop": 1,
+      "degree": 4,
+      "pagerank": 0.0067,
+      "cluster": 3
+    },
+    {
+      "id": "ref_54",
+      "ref_id": 54,
+      "label": "[54] Zhou F (2004)",
+      "title": "First-principles prediction of redox potentials in transition-metal compounds with LDA + U",
+      "authors": "Zhou F, Cococcioni M, Marianetti CA, Morgan D, Ceder G",
+      "venue": "Physical Review B—Condensed Matter and Materials Physics",
+      "year": 2004,
+      "citations": 1080,
+      "openalex_id": "https://openalex.org/W2060937228",
+      "doi": "https://doi.org/10.1103/physrevb.70.235121",
+      "concepts": [
+        "Intercalation (chemistry)",
+        "Lithium (medication)",
+        "Spinel",
+        "Redox",
+        "Transition metal"
+      ],
+      "hop": 1,
+      "degree": 8,
+      "pagerank": 0.0101,
+      "cluster": 1
+    },
+    {
+      "id": "ref_55",
+      "ref_id": 55,
+      "label": "[55] Cococcioni M (2005)",
+      "title": "Linear response approach to the calculation of the effective interaction parameters in the LDA + U method",
+      "authors": "Cococcioni M, De Gironcoli S",
+      "venue": "Physical Review B—Condensed Matter and Materials Physics",
+      "year": 2005,
+      "citations": 3676,
+      "openalex_id": "https://openalex.org/W2043691039",
+      "doi": "https://doi.org/10.1103/physrevb.71.035105",
+      "concepts": [
+        "Pseudopotential",
+        "Atomic orbital",
+        "Ab initio",
+        "Algorithm",
+        "Invariant (physics)"
+      ],
+      "hop": 1,
+      "degree": 4,
+      "pagerank": 0.0055,
+      "cluster": 1
+    },
+    {
+      "id": "ref_56",
+      "ref_id": 56,
+      "label": "[56] Wang L (2006)",
+      "title": "Oxidation energies of transition metal oxides within the GGA + U framework",
+      "authors": "Wang L, Maxisch T, Ceder G",
+      "venue": "Physical Review B—Condensed Matter and Materials Physics",
+      "year": 2006,
+      "citations": 2733,
+      "openalex_id": "https://openalex.org/W1985628158",
+      "doi": "https://doi.org/10.1103/physrevb.73.195107",
+      "concepts": [
+        "Metal",
+        "Binding energy",
+        "Enthalpy",
+        "Energy (signal processing)",
+        "Transition metal"
+      ],
+      "hop": 1,
+      "degree": 10,
+      "pagerank": 0.0128,
+      "cluster": 1
+    },
+    {
+      "id": "ref_57",
+      "ref_id": 57,
+      "label": "[57] Jain A (2011)",
+      "title": "Formation enthalpies by mixing GGA and GGA + U calculations",
+      "authors": "Jain A, Hautier G, Ong SP, Moore CJ, Fischer CC, Persson KA, et al",
+      "venue": "Physical Review B—Condensed Matter and Materials Physics",
+      "year": 2011,
+      "citations": 1311,
+      "openalex_id": "https://openalex.org/W1998010646",
+      "doi": "https://doi.org/10.1103/physrevb.84.045115",
+      "concepts": [
+        "Ternary operation",
+        "Mixing (physics)",
+        "Thermodynamics",
+        "Materials science",
+        "Phase diagram"
+      ],
+      "hop": 1,
+      "degree": 13,
+      "pagerank": 0.0119,
+      "cluster": 1
+    },
+    {
+      "id": "ref_58",
+      "ref_id": 58,
+      "label": "[58] Wang M (2004)",
+      "title": "Enthalpy of formation of LiNiO2, LiCoO2 and their solid solution, LiNi1xCoxO2",
+      "authors": "Wang M, Navrotsky A",
+      "venue": "Solid State Ionics",
+      "year": 2004,
+      "citations": 15,
+      "openalex_id": "ref_58",
+      "doi": null,
+      "concepts": [
+        "Phonons",
+        "Computational Physics"
+      ],
+      "hop": 1,
+      "degree": 1,
+      "pagerank": 0.0029,
+      "cluster": 1
+    },
+    {
+      "id": "ref_59",
+      "ref_id": 59,
+      "label": "[59] Zhou F (2019)",
+      "title": "Compressive sensing lattice dynamics. I. General formalism",
+      "authors": "Zhou F, Nielson W, Xia Y, Ozolin¸ˇs V",
+      "venue": "I",
+      "year": 2019,
+      "citations": 146,
+      "openalex_id": "https://openalex.org/W2803529328",
+      "doi": "https://doi.org/10.1103/physrevb.100.184308",
+      "concepts": [
+        "Formalism (music)",
+        "Statistical physics",
+        "Compressed sensing",
+        "Lattice (music)",
+        "Classical mechanics"
+      ],
+      "hop": 1,
+      "degree": 22,
+      "pagerank": 0.0178,
+      "cluster": 2
+    },
+    {
+      "id": "ref_60",
+      "ref_id": 60,
+      "label": "[60] Esfarjani K (2008)",
+      "title": "Method to extract anharmonic force constants from first principles calculations",
+      "authors": "Esfarjani K, Stokes HT",
+      "venue": "Physical Review B—Condensed Matter and Materials Physics",
+      "year": 2008,
+      "citations": 396,
+      "openalex_id": "https://openalex.org/W2007060407",
+      "doi": "https://doi.org/10.1103/physrevb.77.144112",
+      "concepts": [
+        "Anharmonicity",
+        "Force constant",
+        "Physics",
+        "Harmonic",
+        "Homogeneous space"
+      ],
+      "hop": 1,
+      "degree": 16,
+      "pagerank": 0.017,
+      "cluster": 2
+    },
+    {
+      "id": "ref_61",
+      "ref_id": 61,
+      "label": "[61] Zhou F (2019)",
+      "title": "Compressive sensing lattice dynamics. I. General formalism",
+      "authors": "Zhou F, Sadigh B, ˚Aberg D, Xia Y, Ozolin¸ˇs V",
+      "venue": "II",
+      "year": 2019,
+      "citations": 146,
+      "openalex_id": "https://openalex.org/W2803529328",
+      "doi": "https://doi.org/10.1103/physrevb.100.184308",
+      "concepts": [
+        "Formalism (music)",
+        "Statistical physics",
+        "Compressed sensing",
+        "Lattice (music)",
+        "Classical mechanics"
+      ],
+      "hop": 1,
+      "degree": 22,
+      "pagerank": 0.0178,
+      "cluster": 2
+    },
+    {
+      "id": "ref_62",
+      "ref_id": 62,
+      "label": "[62] Lin C (2022)",
+      "title": "General invariance and equilibrium conditions for lattice dynamics in 1D, 2D, and 3D materials",
+      "authors": "Lin C, Ponc´e S, Marzari N",
+      "venue": "npj Computational Materials",
+      "year": 2022,
+      "citations": 73,
+      "openalex_id": "https://openalex.org/W4309116835",
+      "doi": "https://doi.org/10.1038/s41524-022-00920-6",
+      "concepts": [
+        "Phonon",
+        "Long wavelength limit",
+        "Condensed matter physics",
+        "Quadratic equation",
+        "Physics"
+      ],
+      "hop": 1,
+      "degree": 11,
+      "pagerank": 0.0128,
+      "cluster": 2
+    },
+    {
+      "id": "ref_63",
+      "ref_id": 63,
+      "label": "[63] Parlinski K (1997)",
+      "title": "First-Principles Determination of the Soft Mode in Cubic ZrO 2",
+      "authors": "Parlinski K, Li Z, Kawazoe Y",
+      "venue": "Physical Review Letters",
+      "year": 1997,
+      "citations": 2841,
+      "openalex_id": "https://openalex.org/W1991432121",
+      "doi": "https://doi.org/10.1103/physrevlett.78.4063",
+      "concepts": [
+        "Phonon",
+        "Brillouin zone",
+        "Tetragonal crystal system",
+        "Supercell",
+        "Physics"
+      ],
+      "hop": 1,
+      "degree": 15,
+      "pagerank": 0.0213,
+      "cluster": 2
+    },
+    {
+      "id": "ref_64",
+      "ref_id": 64,
+      "label": "[64] Wang Y (2024)",
+      "title": "Interfacial reaction boosts thermal conductance of room-temperature integrated semiconductor interfaces stable up to 1100 C",
+      "authors": "Wang Y, Wang J, Wang W, Mei Z, Shang S, Chen L, et al",
+      "venue": "Journal of Physics: Condensed Matter",
+      "year": 2024,
+      "citations": 3,
+      "openalex_id": "https://openalex.org/W4394867758",
+      "doi": "https://doi.org/10.48550/arxiv.2404.09120",
+      "concepts": [
+        "Materials science",
+        "Diamond",
+        "Semiconductor",
+        "Thermal conductivity",
+        "Optoelectronics"
+      ],
+      "hop": 1,
+      "degree": 1,
+      "pagerank": 0.0029,
+      "cluster": 1
+    },
+    {
+      "id": "ref_65",
+      "ref_id": 65,
+      "label": "[65] Ganose AM (2025)",
+      "title": "Atomate2: modular workflows for materials science",
+      "authors": "Ganose AM, Sahasrabuddhe H, Asta M, Beck K, Biswas T, Bonkowski A, et al",
+      "venue": "Digital Discovery",
+      "year": 2025,
+      "citations": 38,
+      "openalex_id": "https://openalex.org/W4411845957",
+      "doi": "https://doi.org/10.1039/d5dd00019j",
+      "concepts": [
+        "Workflow",
+        "Orchestration",
+        "Interoperability",
+        "Modular design",
+        "Computer science"
+      ],
+      "hop": 1,
+      "degree": 23,
+      "pagerank": 0.0282,
+      "cluster": 1
+    },
+    {
+      "id": "ref_66",
+      "ref_id": 66,
+      "label": "[66] Tadano T (2014)",
+      "title": "Anharmonic force constants extracted from first-principles molecular dynamics: applications to heat transfer simulations",
+      "authors": "Tadano T, Gohda Y, Tsuneyuki S",
+      "venue": "Journal of Physics: Condensed Matter",
+      "year": 2014,
+      "citations": 682,
+      "openalex_id": "https://openalex.org/W2075833840",
+      "doi": "https://doi.org/10.1088/0953-8984/26/22/225402",
+      "concepts": [
+        "Anharmonicity",
+        "Molecular dynamics",
+        "Thermal conductivity",
+        "Extrapolation",
+        "Quartic function"
+      ],
+      "hop": 1,
+      "degree": 17,
+      "pagerank": 0.0195,
+      "cluster": 2
+    },
+    {
+      "id": "ref_67",
+      "ref_id": 67,
+      "label": "[67] Nelson LJ (2013)",
+      "title": "Compressive sensing as a paradigm for building physics models",
+      "authors": "Nelson LJ, Hart GL, Zhou F, Ozolin¸ˇs V",
+      "venue": "Physical Review B—Condensed Matter and Materials Physics",
+      "year": 2013,
+      "citations": 239,
+      "openalex_id": "https://openalex.org/W1747451850",
+      "doi": "https://doi.org/10.1103/physrevb.87.035125",
+      "concepts": [
+        "Compressed sensing",
+        "Physics",
+        "Computer science",
+        "Statistical physics",
+        "Artificial intelligence"
+      ],
+      "hop": 1,
+      "degree": 13,
+      "pagerank": 0.0158,
+      "cluster": 2
+    },
+    {
+      "id": "ref_68",
+      "ref_id": 68,
+      "label": "[68] Sahasrabuddhe H (2021)",
+      "title": "Software for the frontiers of quantum chemistry: An overview of developments in the Q-Chem 5 package",
+      "authors": "Sahasrabuddhe H, Zheng J, Lin C, Kaplan A, Mathis T, Huck P, et al.",
+      "venue": "Zenodo; 2026",
+      "year": 2021,
+      "citations": 1415,
+      "openalex_id": "https://openalex.org/W3193988690",
+      "doi": "https://doi.org/10.1063/5.0055522",
+      "concepts": [
+        "Software",
+        "Quantum chemistry",
+        "Software package",
+        "Chemistry",
+        "Computer science"
+      ],
+      "hop": 1,
+      "degree": 2,
+      "pagerank": 0.0042,
+      "cluster": 1
+    },
+    {
+      "id": "ref_69",
+      "ref_id": 69,
+      "label": "[69] Hinuma Y (2016)",
+      "title": "Band structure diagram paths based on crystallography",
+      "authors": "Hinuma Y, Pizzi G, Kumagai Y, Oba F, Tanaka I",
+      "venue": "Computational Materials Science",
+      "year": 2016,
+      "citations": 11,
+      "openalex_id": "https://openalex.org/W2337681969",
+      "doi": "https://doi.org/10.1016/j.commatsci.2016.10.015",
+      "concepts": [
+        "Brillouin zone",
+        "Reciprocal lattice",
+        "Image stitching",
+        "Band diagram",
+        "Electronic band structure"
+      ],
+      "hop": 1,
+      "degree": 12,
+      "pagerank": 0.0088,
+      "cluster": 1
+    },
+    {
+      "id": "ref_70",
+      "ref_id": 70,
+      "label": "[70] Setyawan W (2010)",
+      "title": "High-throughput electronic band structure calculations: Challenges and tools",
+      "authors": "Setyawan W, Curtarolo S",
+      "venue": "Computational materials science",
+      "year": 2010,
+      "citations": 1717,
+      "openalex_id": "https://openalex.org/W2950873748",
+      "doi": "https://doi.org/10.1016/j.commatsci.2010.05.010",
+      "concepts": [
+        "Bravais lattice",
+        "Computer science",
+        "Standardization",
+        "Brillouin zone",
+        "Robustness (evolution)"
+      ],
+      "hop": 1,
+      "degree": 7,
+      "pagerank": 0.0088,
+      "cluster": 1
+    },
+    {
+      "id": "ref_71",
+      "ref_id": 71,
+      "label": "[71] Munro JM (2020)",
+      "title": "An improved symmetry-based approach to reciprocal space path selection in band structure calculations",
+      "authors": "Munro JM, Latimer K, Horton MK, Dwaraknath S, Persson KA",
+      "venue": "npj Computational Materials",
+      "year": 2020,
+      "citations": 124,
+      "openalex_id": "https://openalex.org/W3046136468",
+      "doi": "https://doi.org/10.1038/s41524-020-00383-7",
+      "concepts": [
+        "Brillouin zone",
+        "Reciprocal lattice",
+        "Symmetry (geometry)",
+        "Path (computing)",
+        "Quasiparticle"
+      ],
+      "hop": 1,
+      "degree": 17,
+      "pagerank": 0.0092,
+      "cluster": 1
+    },
+    {
+      "id": "ref_72",
+      "ref_id": 72,
+      "label": "[72] Miranda H (2022)",
+      "title": "First-principles Phonon Calculations with Phonopy and Phono3py",
+      "authors": "Miranda H",
+      "venue": "Accessed: 202509-28",
+      "year": 2022,
+      "citations": 1795,
+      "openalex_id": "https://openalex.org/W4310714033",
+      "doi": "https://doi.org/10.7566/jpsj.92.012001",
+      "concepts": [
+        "Phonon",
+        "Anharmonicity",
+        "Physics",
+        "Harmonic",
+        "Computer science"
+      ],
+      "hop": 1,
+      "degree": 26,
+      "pagerank": 0.0185,
+      "cluster": 2
+    },
+    {
+      "id": "ref_73",
+      "ref_id": 73,
+      "label": "[73] Riebesell J (2025)",
+      "title": "Probing out-of-distribution generalization in machine learning for materials",
+      "authors": "Riebesell J, Yang HD, Goodall R, Baird SG",
+      "venue": "University of Cambridge; University of Utah",
+      "year": 2025,
+      "citations": 61,
+      "openalex_id": "https://openalex.org/W4406284830",
+      "doi": "https://doi.org/10.1038/s43246-024-00731-w",
+      "concepts": [
+        "Generalization",
+        "Distribution (mathematics)",
+        "Computer science",
+        "Artificial intelligence",
+        "Mathematics"
+      ],
+      "hop": 1,
+      "degree": 5,
+      "pagerank": 0.0057,
+      "cluster": 1
+    },
+    {
+      "id": "ref_74",
+      "ref_id": 74,
+      "label": "[74] Zheng J (2024)",
+      "title": "Unravelling ultralow thermal conductivity in perovskite Cs2AgBiBr6: dominant wave-like phonon tunnelling and strong anharmonicity",
+      "authors": "Zheng J, Lin C, Lin C, Hautier G, Guo R, Huang B",
+      "venue": "Npj Computational Materials",
+      "year": 2024,
+      "citations": 114,
+      "openalex_id": "https://openalex.org/W4391559133",
+      "doi": "https://doi.org/10.1038/s41524-024-01211-y",
+      "concepts": [
+        "Anharmonicity",
+        "Phonon",
+        "Quantum tunnelling",
+        "Condensed matter physics",
+        "Thermal conductivity"
+      ],
+      "hop": 1,
+      "degree": 21,
+      "pagerank": 0.0212,
+      "cluster": 2
+    },
+    {
+      "id": "ref_75",
+      "ref_id": 75,
+      "label": "[75] Zheng J (2025)",
+      "title": "Ineffectiveness of formamidine in suppressing ultralow thermal conductivity in cubic hybrid perovskite FAPbI3",
+      "authors": "Zheng J, Chang Z, Lin C, Lin C, Zhou Y, Huang B, et al",
+      "venue": "npj Computational Materials",
+      "year": 2025,
+      "citations": 11,
+      "openalex_id": "https://openalex.org/W4415466766",
+      "doi": "https://doi.org/10.1038/s41524-025-01785-1",
+      "concepts": [
+        "Anharmonicity",
+        "Thermal conductivity",
+        "Condensed matter physics",
+        "Thermal conduction",
+        "Materials science"
+      ],
+      "hop": 1,
+      "degree": 17,
+      "pagerank": 0.0186,
+      "cluster": 2
+    },
+    {
+      "id": "ref_76",
+      "ref_id": 76,
+      "label": "[76] Ong SP (2012)",
+      "title": "Python Materials Genomics (pymatgen): A robust, open-source python library for materials analysis",
+      "authors": "Ong SP, Richards WD, Jain A, Hautier G, Kocher M, Cholia S, et al",
+      "venue": "Computational Materials Science",
+      "year": 2012,
+      "citations": 4494,
+      "openalex_id": "https://openalex.org/W2015197254",
+      "doi": "https://doi.org/10.1016/j.commatsci.2012.10.028",
+      "concepts": [
+        "Python (programming language)",
+        "Computer science",
+        "Computational science",
+        "Software",
+        "Application programming interface"
+      ],
+      "hop": 1,
+      "degree": 16,
+      "pagerank": 0.0241,
+      "cluster": 1
+    },
+    {
+      "id": "ref_77",
+      "ref_id": 77,
+      "label": "[77] Jain A (2015)",
+      "title": "FireWorks: a dynamic workflow system designed for high‐throughput applications",
+      "authors": "Jain A, Ong SP, Chen W, Medasani B, Qu X, Kocher M, et al",
+      "venue": "Concurrency and Computation: Practice and Experience",
+      "year": 2015,
+      "citations": 575,
+      "openalex_id": "https://openalex.org/W1798528872",
+      "doi": "https://doi.org/10.1002/cpe.3505",
+      "concepts": [
+        "Workflow",
+        "Computer science",
+        "Supercomputer",
+        "Python (programming language)",
+        "Throughput"
+      ],
+      "hop": 1,
+      "degree": 6,
+      "pagerank": 0.0098,
+      "cluster": 1
+    },
+    {
+      "id": "ref_78",
+      "ref_id": 78,
+      "label": "[78] Rosen AS (2024)",
+      "title": "Jobflow: Computational Workflows Made Simple",
+      "authors": "Rosen AS, Gallant M, George J, Riebesell J, Sahasrabuddhe H, Shen JX, et al",
+      "venue": "Journal of Open Source Software",
+      "year": 2024,
+      "citations": 40,
+      "openalex_id": "https://openalex.org/W4390650196",
+      "doi": "https://doi.org/10.21105/joss.05995",
+      "concepts": [
+        "Workflow",
+        "Computer science",
+        "Python (programming language)",
+        "Distributed computing",
+        "Adapter (computing)"
+      ],
+      "hop": 1,
+      "degree": 5,
+      "pagerank": 0.0083,
+      "cluster": 1
+    },
+    {
+      "id": "ref_79",
+      "ref_id": 79,
+      "label": "[79] Dudarev SL (2023)",
+      "title": "Misoriented high-entropy iridium ruthenium oxide for acidic water splitting",
+      "authors": "Dudarev SL, Botton GA, Savrasov SY, Humphreys C, Sutton AP",
+      "venue": "Physical Review B",
+      "year": 2023,
+      "citations": 289,
+      "openalex_id": "https://openalex.org/W4386766553",
+      "doi": "https://doi.org/10.1126/sciadv.adf9144",
+      "concepts": [
+        "Ruthenium",
+        "Overpotential",
+        "Water splitting",
+        "Oxide",
+        "Electrolysis"
+      ],
+      "hop": 1,
+      "degree": 3,
+      "pagerank": 0.0072,
+      "cluster": 1
+    }
+  ],
+  "links": [
+    {
+      "source": "seed",
+      "target": "ref_1",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_2",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_3",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_4",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_5",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_6",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_7",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_8",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_9",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_10",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_11",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_12",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_13",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_14",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_15",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_16",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_17",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_18",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_19",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_20",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_21",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_22",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_23",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_24",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_25",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_26",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_27",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_28",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_29",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_30",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_31",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_32",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_33",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_34",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_35",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_36",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_37",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_38",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_39",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_40",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_41",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_42",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_43",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_44",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_45",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_46",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_47",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_48",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_49",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_50",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_51",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_52",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_53",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_54",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_55",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_56",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_57",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_58",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_59",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_60",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_61",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_62",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_63",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_64",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_65",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_66",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_67",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_68",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_69",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_70",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_71",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_72",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_73",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_74",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_75",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_76",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_77",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_78",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "seed",
+      "target": "ref_79",
+      "type": "cites",
+      "weight": 1.0
+    },
+    {
+      "source": "ref_6",
+      "target": "ref_24",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_6",
+      "target": "ref_49",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_6",
+      "target": "ref_50",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_7",
+      "target": "ref_15",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_8",
+      "target": "ref_9",
+      "type": "bibliographic_coupling",
+      "weight": 0.113
+    },
+    {
+      "source": "ref_8",
+      "target": "ref_24",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_8",
+      "target": "ref_27",
+      "type": "bibliographic_coupling",
+      "weight": 0.191
+    },
+    {
+      "source": "ref_8",
+      "target": "ref_43",
+      "type": "bibliographic_coupling",
+      "weight": 0.078
+    },
+    {
+      "source": "ref_8",
+      "target": "ref_44",
+      "type": "bibliographic_coupling",
+      "weight": 0.114
+    },
+    {
+      "source": "ref_8",
+      "target": "ref_45",
+      "type": "bibliographic_coupling",
+      "weight": 0.071
+    },
+    {
+      "source": "ref_8",
+      "target": "ref_46",
+      "type": "bibliographic_coupling",
+      "weight": 0.098
+    },
+    {
+      "source": "ref_8",
+      "target": "ref_49",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_8",
+      "target": "ref_50",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_8",
+      "target": "ref_59",
+      "type": "bibliographic_coupling",
+      "weight": 0.093
+    },
+    {
+      "source": "ref_8",
+      "target": "ref_60",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_8",
+      "target": "ref_61",
+      "type": "bibliographic_coupling",
+      "weight": 0.093
+    },
+    {
+      "source": "ref_8",
+      "target": "ref_66",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_8",
+      "target": "ref_67",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_8",
+      "target": "ref_74",
+      "type": "bibliographic_coupling",
+      "weight": 0.191
+    },
+    {
+      "source": "ref_8",
+      "target": "ref_75",
+      "type": "bibliographic_coupling",
+      "weight": 0.127
+    },
+    {
+      "source": "ref_9",
+      "target": "ref_7",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_9",
+      "target": "ref_8",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_9",
+      "target": "ref_25",
+      "type": "bibliographic_coupling",
+      "weight": 0.06
+    },
+    {
+      "source": "ref_9",
+      "target": "ref_27",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_9",
+      "target": "ref_27",
+      "type": "bibliographic_coupling",
+      "weight": 0.207
+    },
+    {
+      "source": "ref_9",
+      "target": "ref_29",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_9",
+      "target": "ref_43",
+      "type": "bibliographic_coupling",
+      "weight": 0.054
+    },
+    {
+      "source": "ref_9",
+      "target": "ref_44",
+      "type": "bibliographic_coupling",
+      "weight": 0.083
+    },
+    {
+      "source": "ref_9",
+      "target": "ref_45",
+      "type": "bibliographic_coupling",
+      "weight": 0.085
+    },
+    {
+      "source": "ref_9",
+      "target": "ref_49",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_9",
+      "target": "ref_50",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_9",
+      "target": "ref_52",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_9",
+      "target": "ref_59",
+      "type": "bibliographic_coupling",
+      "weight": 0.067
+    },
+    {
+      "source": "ref_9",
+      "target": "ref_61",
+      "type": "bibliographic_coupling",
+      "weight": 0.067
+    },
+    {
+      "source": "ref_9",
+      "target": "ref_65",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_9",
+      "target": "ref_66",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_9",
+      "target": "ref_67",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_9",
+      "target": "ref_72",
+      "type": "bibliographic_coupling",
+      "weight": 0.06
+    },
+    {
+      "source": "ref_9",
+      "target": "ref_74",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_9",
+      "target": "ref_74",
+      "type": "bibliographic_coupling",
+      "weight": 0.207
+    },
+    {
+      "source": "ref_9",
+      "target": "ref_75",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_9",
+      "target": "ref_75",
+      "type": "bibliographic_coupling",
+      "weight": 0.204
+    },
+    {
+      "source": "ref_12",
+      "target": "ref_13",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_12",
+      "target": "ref_13",
+      "type": "bibliographic_coupling",
+      "weight": 0.116
+    },
+    {
+      "source": "ref_17",
+      "target": "ref_29",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_17",
+      "target": "ref_49",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_19",
+      "target": "ref_43",
+      "type": "bibliographic_coupling",
+      "weight": 0.069
+    },
+    {
+      "source": "ref_19",
+      "target": "ref_44",
+      "type": "bibliographic_coupling",
+      "weight": 0.057
+    },
+    {
+      "source": "ref_19",
+      "target": "ref_49",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_19",
+      "target": "ref_50",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_20",
+      "target": "ref_63",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_22",
+      "target": "ref_20",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_22",
+      "target": "ref_29",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_22",
+      "target": "ref_31",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_22",
+      "target": "ref_51",
+      "type": "bibliographic_coupling",
+      "weight": 0.068
+    },
+    {
+      "source": "ref_22",
+      "target": "ref_56",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_22",
+      "target": "ref_57",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_22",
+      "target": "ref_63",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_23",
+      "target": "ref_24",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_23",
+      "target": "ref_25",
+      "type": "bibliographic_coupling",
+      "weight": 0.067
+    },
+    {
+      "source": "ref_23",
+      "target": "ref_29",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_23",
+      "target": "ref_52",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_23",
+      "target": "ref_70",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_23",
+      "target": "ref_72",
+      "type": "bibliographic_coupling",
+      "weight": 0.067
+    },
+    {
+      "source": "ref_23",
+      "target": "ref_76",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_23",
+      "target": "ref_77",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_24",
+      "target": "ref_63",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_25",
+      "target": "ref_24",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_25",
+      "target": "ref_27",
+      "type": "bibliographic_coupling",
+      "weight": 0.052
+    },
+    {
+      "source": "ref_25",
+      "target": "ref_28",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_25",
+      "target": "ref_28",
+      "type": "bibliographic_coupling",
+      "weight": 0.159
+    },
+    {
+      "source": "ref_25",
+      "target": "ref_29",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_25",
+      "target": "ref_34",
+      "type": "bibliographic_coupling",
+      "weight": 0.053
+    },
+    {
+      "source": "ref_25",
+      "target": "ref_43",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_25",
+      "target": "ref_43",
+      "type": "bibliographic_coupling",
+      "weight": 0.091
+    },
+    {
+      "source": "ref_25",
+      "target": "ref_44",
+      "type": "bibliographic_coupling",
+      "weight": 0.102
+    },
+    {
+      "source": "ref_25",
+      "target": "ref_45",
+      "type": "bibliographic_coupling",
+      "weight": 0.123
+    },
+    {
+      "source": "ref_25",
+      "target": "ref_46",
+      "type": "bibliographic_coupling",
+      "weight": 0.058
+    },
+    {
+      "source": "ref_25",
+      "target": "ref_52",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_25",
+      "target": "ref_59",
+      "type": "bibliographic_coupling",
+      "weight": 0.099
+    },
+    {
+      "source": "ref_25",
+      "target": "ref_60",
+      "type": "bibliographic_coupling",
+      "weight": 0.066
+    },
+    {
+      "source": "ref_25",
+      "target": "ref_61",
+      "type": "bibliographic_coupling",
+      "weight": 0.099
+    },
+    {
+      "source": "ref_25",
+      "target": "ref_62",
+      "type": "bibliographic_coupling",
+      "weight": 0.066
+    },
+    {
+      "source": "ref_25",
+      "target": "ref_63",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_25",
+      "target": "ref_66",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_25",
+      "target": "ref_72",
+      "type": "bibliographic_coupling",
+      "weight": 1.0
+    },
+    {
+      "source": "ref_25",
+      "target": "ref_74",
+      "type": "bibliographic_coupling",
+      "weight": 0.052
+    },
+    {
+      "source": "ref_27",
+      "target": "ref_1",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_27",
+      "target": "ref_8",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_27",
+      "target": "ref_24",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_27",
+      "target": "ref_43",
+      "type": "bibliographic_coupling",
+      "weight": 0.086
+    },
+    {
+      "source": "ref_27",
+      "target": "ref_44",
+      "type": "bibliographic_coupling",
+      "weight": 0.109
+    },
+    {
+      "source": "ref_27",
+      "target": "ref_45",
+      "type": "bibliographic_coupling",
+      "weight": 0.104
+    },
+    {
+      "source": "ref_27",
+      "target": "ref_46",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_27",
+      "target": "ref_46",
+      "type": "bibliographic_coupling",
+      "weight": 0.055
+    },
+    {
+      "source": "ref_27",
+      "target": "ref_49",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_27",
+      "target": "ref_50",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_27",
+      "target": "ref_52",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_27",
+      "target": "ref_59",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_27",
+      "target": "ref_59",
+      "type": "bibliographic_coupling",
+      "weight": 0.084
+    },
+    {
+      "source": "ref_27",
+      "target": "ref_60",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_27",
+      "target": "ref_61",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_27",
+      "target": "ref_61",
+      "type": "bibliographic_coupling",
+      "weight": 0.084
+    },
+    {
+      "source": "ref_27",
+      "target": "ref_66",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_27",
+      "target": "ref_67",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_27",
+      "target": "ref_72",
+      "type": "bibliographic_coupling",
+      "weight": 0.052
+    },
+    {
+      "source": "ref_27",
+      "target": "ref_74",
+      "type": "bibliographic_coupling",
+      "weight": 1.0
+    },
+    {
+      "source": "ref_27",
+      "target": "ref_75",
+      "type": "bibliographic_coupling",
+      "weight": 0.361
+    },
+    {
+      "source": "ref_28",
+      "target": "ref_25",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_28",
+      "target": "ref_43",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_28",
+      "target": "ref_44",
+      "type": "bibliographic_coupling",
+      "weight": 0.067
+    },
+    {
+      "source": "ref_28",
+      "target": "ref_63",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_28",
+      "target": "ref_69",
+      "type": "bibliographic_coupling",
+      "weight": 0.052
+    },
+    {
+      "source": "ref_28",
+      "target": "ref_72",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_28",
+      "target": "ref_72",
+      "type": "bibliographic_coupling",
+      "weight": 0.159
+    },
+    {
+      "source": "ref_29",
+      "target": "ref_31",
+      "type": "bibliographic_coupling",
+      "weight": 0.117
+    },
+    {
+      "source": "ref_29",
+      "target": "ref_49",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_29",
+      "target": "ref_56",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_29",
+      "target": "ref_57",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_29",
+      "target": "ref_57",
+      "type": "bibliographic_coupling",
+      "weight": 0.095
+    },
+    {
+      "source": "ref_29",
+      "target": "ref_76",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_29",
+      "target": "ref_76",
+      "type": "bibliographic_coupling",
+      "weight": 0.12
+    },
+    {
+      "source": "ref_31",
+      "target": "ref_29",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_31",
+      "target": "ref_34",
+      "type": "bibliographic_coupling",
+      "weight": 0.064
+    },
+    {
+      "source": "ref_31",
+      "target": "ref_49",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_31",
+      "target": "ref_50",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_31",
+      "target": "ref_56",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_31",
+      "target": "ref_57",
+      "type": "bibliographic_coupling",
+      "weight": 0.091
+    },
+    {
+      "source": "ref_31",
+      "target": "ref_69",
+      "type": "bibliographic_coupling",
+      "weight": 0.067
+    },
+    {
+      "source": "ref_31",
+      "target": "ref_70",
+      "type": "bibliographic_coupling",
+      "weight": 0.061
+    },
+    {
+      "source": "ref_31",
+      "target": "ref_71",
+      "type": "bibliographic_coupling",
+      "weight": 0.074
+    },
+    {
+      "source": "ref_31",
+      "target": "ref_76",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_32",
+      "target": "ref_20",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_32",
+      "target": "ref_33",
+      "type": "bibliographic_coupling",
+      "weight": 0.075
+    },
+    {
+      "source": "ref_32",
+      "target": "ref_49",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_33",
+      "target": "ref_23",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_33",
+      "target": "ref_24",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_33",
+      "target": "ref_29",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_33",
+      "target": "ref_34",
+      "type": "bibliographic_coupling",
+      "weight": 0.053
+    },
+    {
+      "source": "ref_33",
+      "target": "ref_37",
+      "type": "bibliographic_coupling",
+      "weight": 0.072
+    },
+    {
+      "source": "ref_33",
+      "target": "ref_40",
+      "type": "bibliographic_coupling",
+      "weight": 0.062
+    },
+    {
+      "source": "ref_33",
+      "target": "ref_41",
+      "type": "bibliographic_coupling",
+      "weight": 0.065
+    },
+    {
+      "source": "ref_33",
+      "target": "ref_71",
+      "type": "bibliographic_coupling",
+      "weight": 0.058
+    },
+    {
+      "source": "ref_33",
+      "target": "ref_76",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_34",
+      "target": "ref_25",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_34",
+      "target": "ref_28",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_34",
+      "target": "ref_29",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_34",
+      "target": "ref_31",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_34",
+      "target": "ref_32",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_34",
+      "target": "ref_33",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_34",
+      "target": "ref_35",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_34",
+      "target": "ref_37",
+      "type": "bibliographic_coupling",
+      "weight": 0.125
+    },
+    {
+      "source": "ref_34",
+      "target": "ref_39",
+      "type": "bibliographic_coupling",
+      "weight": 0.065
+    },
+    {
+      "source": "ref_34",
+      "target": "ref_40",
+      "type": "bibliographic_coupling",
+      "weight": 0.057
+    },
+    {
+      "source": "ref_34",
+      "target": "ref_41",
+      "type": "bibliographic_coupling",
+      "weight": 0.096
+    },
+    {
+      "source": "ref_34",
+      "target": "ref_45",
+      "type": "bibliographic_coupling",
+      "weight": 0.072
+    },
+    {
+      "source": "ref_34",
+      "target": "ref_46",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_34",
+      "target": "ref_49",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_34",
+      "target": "ref_50",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_34",
+      "target": "ref_52",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_34",
+      "target": "ref_63",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_34",
+      "target": "ref_65",
+      "type": "bibliographic_coupling",
+      "weight": 0.061
+    },
+    {
+      "source": "ref_34",
+      "target": "ref_71",
+      "type": "bibliographic_coupling",
+      "weight": 0.063
+    },
+    {
+      "source": "ref_34",
+      "target": "ref_72",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_34",
+      "target": "ref_72",
+      "type": "bibliographic_coupling",
+      "weight": 0.053
+    },
+    {
+      "source": "ref_37",
+      "target": "ref_25",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_37",
+      "target": "ref_29",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_37",
+      "target": "ref_31",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_37",
+      "target": "ref_39",
+      "type": "bibliographic_coupling",
+      "weight": 0.151
+    },
+    {
+      "source": "ref_37",
+      "target": "ref_40",
+      "type": "bibliographic_coupling",
+      "weight": 0.076
+    },
+    {
+      "source": "ref_37",
+      "target": "ref_41",
+      "type": "bibliographic_coupling",
+      "weight": 0.145
+    },
+    {
+      "source": "ref_37",
+      "target": "ref_44",
+      "type": "bibliographic_coupling",
+      "weight": 0.053
+    },
+    {
+      "source": "ref_37",
+      "target": "ref_45",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_37",
+      "target": "ref_45",
+      "type": "bibliographic_coupling",
+      "weight": 0.073
+    },
+    {
+      "source": "ref_37",
+      "target": "ref_49",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_37",
+      "target": "ref_52",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_37",
+      "target": "ref_65",
+      "type": "bibliographic_coupling",
+      "weight": 0.078
+    },
+    {
+      "source": "ref_37",
+      "target": "ref_71",
+      "type": "bibliographic_coupling",
+      "weight": 0.061
+    },
+    {
+      "source": "ref_37",
+      "target": "ref_72",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_37",
+      "target": "ref_73",
+      "type": "bibliographic_coupling",
+      "weight": 0.056
+    },
+    {
+      "source": "ref_39",
+      "target": "ref_41",
+      "type": "bibliographic_coupling",
+      "weight": 0.094
+    },
+    {
+      "source": "ref_39",
+      "target": "ref_49",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_39",
+      "target": "ref_71",
+      "type": "bibliographic_coupling",
+      "weight": 0.062
+    },
+    {
+      "source": "ref_40",
+      "target": "ref_19",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_40",
+      "target": "ref_25",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_40",
+      "target": "ref_29",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_40",
+      "target": "ref_41",
+      "type": "bibliographic_coupling",
+      "weight": 0.059
+    },
+    {
+      "source": "ref_40",
+      "target": "ref_63",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_40",
+      "target": "ref_65",
+      "type": "bibliographic_coupling",
+      "weight": 0.055
+    },
+    {
+      "source": "ref_40",
+      "target": "ref_71",
+      "type": "bibliographic_coupling",
+      "weight": 0.051
+    },
+    {
+      "source": "ref_40",
+      "target": "ref_72",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_40",
+      "target": "ref_73",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_40",
+      "target": "ref_76",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_41",
+      "target": "ref_25",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_41",
+      "target": "ref_28",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_41",
+      "target": "ref_29",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_41",
+      "target": "ref_35",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_41",
+      "target": "ref_37",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_41",
+      "target": "ref_40",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_41",
+      "target": "ref_45",
+      "type": "bibliographic_coupling",
+      "weight": 0.061
+    },
+    {
+      "source": "ref_41",
+      "target": "ref_49",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_41",
+      "target": "ref_50",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_41",
+      "target": "ref_65",
+      "type": "bibliographic_coupling",
+      "weight": 0.062
+    },
+    {
+      "source": "ref_41",
+      "target": "ref_69",
+      "type": "bibliographic_coupling",
+      "weight": 0.058
+    },
+    {
+      "source": "ref_41",
+      "target": "ref_71",
+      "type": "bibliographic_coupling",
+      "weight": 0.053
+    },
+    {
+      "source": "ref_41",
+      "target": "ref_72",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_41",
+      "target": "ref_76",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_43",
+      "target": "ref_44",
+      "type": "bibliographic_coupling",
+      "weight": 0.293
+    },
+    {
+      "source": "ref_43",
+      "target": "ref_45",
+      "type": "bibliographic_coupling",
+      "weight": 0.1
+    },
+    {
+      "source": "ref_43",
+      "target": "ref_46",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_43",
+      "target": "ref_46",
+      "type": "bibliographic_coupling",
+      "weight": 0.111
+    },
+    {
+      "source": "ref_43",
+      "target": "ref_49",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_43",
+      "target": "ref_50",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_43",
+      "target": "ref_59",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_43",
+      "target": "ref_59",
+      "type": "bibliographic_coupling",
+      "weight": 0.116
+    },
+    {
+      "source": "ref_43",
+      "target": "ref_60",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_43",
+      "target": "ref_60",
+      "type": "bibliographic_coupling",
+      "weight": 0.057
+    },
+    {
+      "source": "ref_43",
+      "target": "ref_61",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_43",
+      "target": "ref_61",
+      "type": "bibliographic_coupling",
+      "weight": 0.116
+    },
+    {
+      "source": "ref_43",
+      "target": "ref_62",
+      "type": "bibliographic_coupling",
+      "weight": 0.082
+    },
+    {
+      "source": "ref_43",
+      "target": "ref_65",
+      "type": "bibliographic_coupling",
+      "weight": 0.051
+    },
+    {
+      "source": "ref_43",
+      "target": "ref_66",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_43",
+      "target": "ref_67",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_43",
+      "target": "ref_72",
+      "type": "bibliographic_coupling",
+      "weight": 0.091
+    },
+    {
+      "source": "ref_43",
+      "target": "ref_74",
+      "type": "bibliographic_coupling",
+      "weight": 0.086
+    },
+    {
+      "source": "ref_43",
+      "target": "ref_75",
+      "type": "bibliographic_coupling",
+      "weight": 0.077
+    },
+    {
+      "source": "ref_44",
+      "target": "ref_6",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_44",
+      "target": "ref_43",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_44",
+      "target": "ref_45",
+      "type": "bibliographic_coupling",
+      "weight": 0.135
+    },
+    {
+      "source": "ref_44",
+      "target": "ref_46",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_44",
+      "target": "ref_46",
+      "type": "bibliographic_coupling",
+      "weight": 0.129
+    },
+    {
+      "source": "ref_44",
+      "target": "ref_49",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_44",
+      "target": "ref_50",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_44",
+      "target": "ref_59",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_44",
+      "target": "ref_59",
+      "type": "bibliographic_coupling",
+      "weight": 0.176
+    },
+    {
+      "source": "ref_44",
+      "target": "ref_60",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_44",
+      "target": "ref_61",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_44",
+      "target": "ref_61",
+      "type": "bibliographic_coupling",
+      "weight": 0.176
+    },
+    {
+      "source": "ref_44",
+      "target": "ref_63",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_44",
+      "target": "ref_66",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_44",
+      "target": "ref_67",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_44",
+      "target": "ref_69",
+      "type": "bibliographic_coupling",
+      "weight": 0.055
+    },
+    {
+      "source": "ref_44",
+      "target": "ref_71",
+      "type": "bibliographic_coupling",
+      "weight": 0.051
+    },
+    {
+      "source": "ref_44",
+      "target": "ref_72",
+      "type": "bibliographic_coupling",
+      "weight": 0.102
+    },
+    {
+      "source": "ref_44",
+      "target": "ref_74",
+      "type": "bibliographic_coupling",
+      "weight": 0.109
+    },
+    {
+      "source": "ref_44",
+      "target": "ref_75",
+      "type": "bibliographic_coupling",
+      "weight": 0.106
+    },
+    {
+      "source": "ref_45",
+      "target": "ref_24",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_45",
+      "target": "ref_28",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_45",
+      "target": "ref_29",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_45",
+      "target": "ref_31",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_45",
+      "target": "ref_43",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_45",
+      "target": "ref_44",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_45",
+      "target": "ref_46",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_45",
+      "target": "ref_46",
+      "type": "bibliographic_coupling",
+      "weight": 0.051
+    },
+    {
+      "source": "ref_45",
+      "target": "ref_50",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_45",
+      "target": "ref_52",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_45",
+      "target": "ref_59",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_45",
+      "target": "ref_59",
+      "type": "bibliographic_coupling",
+      "weight": 0.118
+    },
+    {
+      "source": "ref_45",
+      "target": "ref_61",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_45",
+      "target": "ref_61",
+      "type": "bibliographic_coupling",
+      "weight": 0.118
+    },
+    {
+      "source": "ref_45",
+      "target": "ref_62",
+      "type": "bibliographic_coupling",
+      "weight": 0.06
+    },
+    {
+      "source": "ref_45",
+      "target": "ref_65",
+      "type": "bibliographic_coupling",
+      "weight": 0.116
+    },
+    {
+      "source": "ref_45",
+      "target": "ref_66",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_45",
+      "target": "ref_72",
+      "type": "bibliographic_coupling",
+      "weight": 0.123
+    },
+    {
+      "source": "ref_45",
+      "target": "ref_74",
+      "type": "bibliographic_coupling",
+      "weight": 0.104
+    },
+    {
+      "source": "ref_45",
+      "target": "ref_75",
+      "type": "bibliographic_coupling",
+      "weight": 0.084
+    },
+    {
+      "source": "ref_45",
+      "target": "ref_76",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_45",
+      "target": "ref_77",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_45",
+      "target": "ref_78",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_46",
+      "target": "ref_24",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_46",
+      "target": "ref_50",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_46",
+      "target": "ref_59",
+      "type": "bibliographic_coupling",
+      "weight": 0.274
+    },
+    {
+      "source": "ref_46",
+      "target": "ref_60",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_46",
+      "target": "ref_60",
+      "type": "bibliographic_coupling",
+      "weight": 0.103
+    },
+    {
+      "source": "ref_46",
+      "target": "ref_61",
+      "type": "bibliographic_coupling",
+      "weight": 0.274
+    },
+    {
+      "source": "ref_46",
+      "target": "ref_63",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_46",
+      "target": "ref_66",
+      "type": "bibliographic_coupling",
+      "weight": 0.079
+    },
+    {
+      "source": "ref_46",
+      "target": "ref_67",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_46",
+      "target": "ref_67",
+      "type": "bibliographic_coupling",
+      "weight": 0.089
+    },
+    {
+      "source": "ref_46",
+      "target": "ref_69",
+      "type": "bibliographic_coupling",
+      "weight": 0.052
+    },
+    {
+      "source": "ref_46",
+      "target": "ref_72",
+      "type": "bibliographic_coupling",
+      "weight": 0.058
+    },
+    {
+      "source": "ref_46",
+      "target": "ref_74",
+      "type": "bibliographic_coupling",
+      "weight": 0.055
+    },
+    {
+      "source": "ref_48",
+      "target": "ref_52",
+      "type": "bibliographic_coupling",
+      "weight": 0.05
+    },
+    {
+      "source": "ref_48",
+      "target": "ref_57",
+      "type": "bibliographic_coupling",
+      "weight": 0.054
+    },
+    {
+      "source": "ref_49",
+      "target": "ref_50",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_49",
+      "target": "ref_50",
+      "type": "bibliographic_coupling",
+      "weight": 0.053
+    },
+    {
+      "source": "ref_51",
+      "target": "ref_22",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_51",
+      "target": "ref_23",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_51",
+      "target": "ref_31",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_51",
+      "target": "ref_49",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_51",
+      "target": "ref_54",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_51",
+      "target": "ref_57",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_51",
+      "target": "ref_65",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_51",
+      "target": "ref_65",
+      "type": "bibliographic_coupling",
+      "weight": 0.061
+    },
+    {
+      "source": "ref_51",
+      "target": "ref_73",
+      "type": "bibliographic_coupling",
+      "weight": 0.055
+    },
+    {
+      "source": "ref_51",
+      "target": "ref_76",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_53",
+      "target": "ref_24",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_53",
+      "target": "ref_50",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_54",
+      "target": "ref_49",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_54",
+      "target": "ref_55",
+      "type": "bibliographic_coupling",
+      "weight": 0.055
+    },
+    {
+      "source": "ref_54",
+      "target": "ref_56",
+      "type": "bibliographic_coupling",
+      "weight": 0.071
+    },
+    {
+      "source": "ref_54",
+      "target": "ref_57",
+      "type": "bibliographic_coupling",
+      "weight": 0.068
+    },
+    {
+      "source": "ref_54",
+      "target": "ref_71",
+      "type": "bibliographic_coupling",
+      "weight": 0.056
+    },
+    {
+      "source": "ref_55",
+      "target": "ref_56",
+      "type": "bibliographic_coupling",
+      "weight": 0.08
+    },
+    {
+      "source": "ref_56",
+      "target": "ref_49",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_56",
+      "target": "ref_54",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_56",
+      "target": "ref_57",
+      "type": "bibliographic_coupling",
+      "weight": 0.103
+    },
+    {
+      "source": "ref_56",
+      "target": "ref_71",
+      "type": "bibliographic_coupling",
+      "weight": 0.062
+    },
+    {
+      "source": "ref_56",
+      "target": "ref_76",
+      "type": "bibliographic_coupling",
+      "weight": 0.056
+    },
+    {
+      "source": "ref_57",
+      "target": "ref_49",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_57",
+      "target": "ref_54",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_57",
+      "target": "ref_56",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_57",
+      "target": "ref_69",
+      "type": "bibliographic_coupling",
+      "weight": 0.065
+    },
+    {
+      "source": "ref_57",
+      "target": "ref_70",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_57",
+      "target": "ref_70",
+      "type": "bibliographic_coupling",
+      "weight": 0.069
+    },
+    {
+      "source": "ref_57",
+      "target": "ref_71",
+      "type": "bibliographic_coupling",
+      "weight": 0.091
+    },
+    {
+      "source": "ref_57",
+      "target": "ref_76",
+      "type": "bibliographic_coupling",
+      "weight": 0.145
+    },
+    {
+      "source": "ref_59",
+      "target": "ref_20",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_59",
+      "target": "ref_24",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_59",
+      "target": "ref_46",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_59",
+      "target": "ref_50",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_59",
+      "target": "ref_60",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_59",
+      "target": "ref_61",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_59",
+      "target": "ref_61",
+      "type": "bibliographic_coupling",
+      "weight": 1.0
+    },
+    {
+      "source": "ref_59",
+      "target": "ref_63",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_59",
+      "target": "ref_66",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_59",
+      "target": "ref_66",
+      "type": "bibliographic_coupling",
+      "weight": 0.053
+    },
+    {
+      "source": "ref_59",
+      "target": "ref_67",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_59",
+      "target": "ref_67",
+      "type": "bibliographic_coupling",
+      "weight": 0.059
+    },
+    {
+      "source": "ref_59",
+      "target": "ref_72",
+      "type": "bibliographic_coupling",
+      "weight": 0.099
+    },
+    {
+      "source": "ref_59",
+      "target": "ref_74",
+      "type": "bibliographic_coupling",
+      "weight": 0.084
+    },
+    {
+      "source": "ref_59",
+      "target": "ref_75",
+      "type": "bibliographic_coupling",
+      "weight": 0.066
+    },
+    {
+      "source": "ref_60",
+      "target": "ref_24",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_60",
+      "target": "ref_49",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_60",
+      "target": "ref_63",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_60",
+      "target": "ref_66",
+      "type": "bibliographic_coupling",
+      "weight": 0.053
+    },
+    {
+      "source": "ref_60",
+      "target": "ref_72",
+      "type": "bibliographic_coupling",
+      "weight": 0.066
+    },
+    {
+      "source": "ref_61",
+      "target": "ref_20",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_61",
+      "target": "ref_24",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_61",
+      "target": "ref_46",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_61",
+      "target": "ref_50",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_61",
+      "target": "ref_59",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_61",
+      "target": "ref_60",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_61",
+      "target": "ref_63",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_61",
+      "target": "ref_66",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_61",
+      "target": "ref_66",
+      "type": "bibliographic_coupling",
+      "weight": 0.053
+    },
+    {
+      "source": "ref_61",
+      "target": "ref_67",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_61",
+      "target": "ref_67",
+      "type": "bibliographic_coupling",
+      "weight": 0.059
+    },
+    {
+      "source": "ref_61",
+      "target": "ref_72",
+      "type": "bibliographic_coupling",
+      "weight": 0.099
+    },
+    {
+      "source": "ref_61",
+      "target": "ref_74",
+      "type": "bibliographic_coupling",
+      "weight": 0.084
+    },
+    {
+      "source": "ref_61",
+      "target": "ref_75",
+      "type": "bibliographic_coupling",
+      "weight": 0.066
+    },
+    {
+      "source": "ref_62",
+      "target": "ref_7",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_62",
+      "target": "ref_24",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_62",
+      "target": "ref_43",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_62",
+      "target": "ref_52",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_62",
+      "target": "ref_59",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_62",
+      "target": "ref_61",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_62",
+      "target": "ref_72",
+      "type": "bibliographic_coupling",
+      "weight": 0.066
+    },
+    {
+      "source": "ref_65",
+      "target": "ref_25",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_65",
+      "target": "ref_29",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_65",
+      "target": "ref_31",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_65",
+      "target": "ref_37",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_65",
+      "target": "ref_43",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_65",
+      "target": "ref_44",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_65",
+      "target": "ref_45",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_65",
+      "target": "ref_49",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_65",
+      "target": "ref_50",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_65",
+      "target": "ref_53",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_65",
+      "target": "ref_59",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_65",
+      "target": "ref_61",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_65",
+      "target": "ref_62",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_65",
+      "target": "ref_68",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_65",
+      "target": "ref_72",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_65",
+      "target": "ref_76",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_65",
+      "target": "ref_78",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_66",
+      "target": "ref_24",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_66",
+      "target": "ref_60",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_66",
+      "target": "ref_63",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_67",
+      "target": "ref_42",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_67",
+      "target": "ref_50",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_69",
+      "target": "ref_29",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_69",
+      "target": "ref_49",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_69",
+      "target": "ref_50",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_69",
+      "target": "ref_70",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_69",
+      "target": "ref_71",
+      "type": "bibliographic_coupling",
+      "weight": 0.171
+    },
+    {
+      "source": "ref_70",
+      "target": "ref_50",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_71",
+      "target": "ref_29",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_71",
+      "target": "ref_49",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_71",
+      "target": "ref_70",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_71",
+      "target": "ref_76",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_72",
+      "target": "ref_24",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_72",
+      "target": "ref_29",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_72",
+      "target": "ref_43",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_72",
+      "target": "ref_52",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_72",
+      "target": "ref_63",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_72",
+      "target": "ref_66",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_72",
+      "target": "ref_74",
+      "type": "bibliographic_coupling",
+      "weight": 0.052
+    },
+    {
+      "source": "ref_73",
+      "target": "ref_29",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_74",
+      "target": "ref_1",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_74",
+      "target": "ref_8",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_74",
+      "target": "ref_24",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_74",
+      "target": "ref_46",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_74",
+      "target": "ref_49",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_74",
+      "target": "ref_50",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_74",
+      "target": "ref_52",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_74",
+      "target": "ref_59",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_74",
+      "target": "ref_60",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_74",
+      "target": "ref_61",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_74",
+      "target": "ref_66",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_74",
+      "target": "ref_67",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_74",
+      "target": "ref_75",
+      "type": "bibliographic_coupling",
+      "weight": 0.361
+    },
+    {
+      "source": "ref_75",
+      "target": "ref_8",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_75",
+      "target": "ref_25",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_75",
+      "target": "ref_27",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_75",
+      "target": "ref_46",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_75",
+      "target": "ref_49",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_75",
+      "target": "ref_59",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_75",
+      "target": "ref_60",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_75",
+      "target": "ref_61",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_75",
+      "target": "ref_66",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_75",
+      "target": "ref_67",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_75",
+      "target": "ref_72",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_75",
+      "target": "ref_74",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_76",
+      "target": "ref_29",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_76",
+      "target": "ref_49",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_76",
+      "target": "ref_54",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_76",
+      "target": "ref_56",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_76",
+      "target": "ref_57",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_77",
+      "target": "ref_29",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_77",
+      "target": "ref_76",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_78",
+      "target": "ref_29",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_78",
+      "target": "ref_77",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_79",
+      "target": "ref_49",
+      "type": "direct_citation",
+      "weight": 2.0
+    },
+    {
+      "source": "ref_79",
+      "target": "ref_55",
+      "type": "direct_citation",
+      "weight": 2.0
+    }
+  ],
+  "clusters": [
+    {
+      "id": 0,
+      "name": "Seed & Core Phonon Database",
+      "color": "#e63946"
+    },
+    {
+      "id": 1,
+      "name": "DFT & Phonon Calculation Software (Phonopy/Pheasy)",
+      "color": "#457b9d"
+    },
+    {
+      "id": 2,
+      "name": "High-Throughput Materials Databases (MP/AFLOW)",
+      "color": "#2a9d8f"
+    },
+    {
+      "id": 3,
+      "name": "Thermal Transport & Hybrid Perovskites",
+      "color": "#e76f51"
+    },
+    {
+      "id": 4,
+      "name": "Machine Learning Potentials & Workflow Tools",
+      "color": "#9b5de5"
+    }
+  ],
+  "stats": {
+    "total_nodes": 80,
+    "total_edges": 513,
+    "density": 0.1399
+  }
+}
