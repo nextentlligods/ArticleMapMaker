@@ -177,6 +177,20 @@ def build_arg_parser() -> argparse.ArgumentParser:
         help="Maximum allowed seed inputs (default 50)",
     )
     parser.add_argument(
+        "--depth",
+        "--citation-depth",
+        dest="citation_depth",
+        type=int,
+        default=None,
+        help="Citation expansion hop depth: 1 = direct refs (default), 2 = refs of refs, etc.",
+    )
+    parser.add_argument(
+        "--max-expanded-papers",
+        type=int,
+        default=None,
+        help="Hard cap on total newly expanded hop-2+ papers (default 500)",
+    )
+    parser.add_argument(
         "-o",
         "--output",
         type=str,
@@ -233,6 +247,8 @@ def main(argv: Optional[list] = None) -> int:
             args.config,
             online_lookup=args.online_lookup,
             fail_fast=args.fail_fast,
+            citation_depth=args.citation_depth,
+            max_expanded_papers=args.max_expanded_papers,
             max_papers=args.max_papers,
             output_path=args.output,
         )
@@ -245,7 +261,7 @@ def main(argv: Optional[list] = None) -> int:
         )
         print(
             f">>> Building v2.0 Pointer-by-ID literature graph from {len(seed_inputs)} input(s) "
-            f"(online_lookup={cfg.online_lookup}, fail_fast={cfg.fail_fast})..."
+            f"(depth={cfg.citation_depth}, online_lookup={cfg.online_lookup}, fail_fast={cfg.fail_fast})..."
         )
         graph_doc = build_literature_graph(seed_inputs, config=cfg, write_output=True)
         stats = graph_doc["meta"]["stats"]

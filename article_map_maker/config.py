@@ -12,6 +12,9 @@ class PipelineConfig:
 
     online_lookup: bool = True
     fail_fast: bool = False
+    citation_depth: int = 1
+    max_expanded_papers: int = 500
+    max_refs_per_expansion: int = 50
     soft_limit: int = 20
     max_papers: int = 50
     coupling_threshold: float = 0.05
@@ -31,6 +34,12 @@ class PipelineConfig:
             raise ValueError("online_lookup must be a boolean")
         if not isinstance(self.fail_fast, bool):
             raise ValueError("fail_fast must be a boolean")
+        if isinstance(self.citation_depth, bool) or not isinstance(self.citation_depth, int) or self.citation_depth < 1:
+            raise ValueError("citation_depth must be an integer >= 1")
+        if self.max_expanded_papers < 0:
+            raise ValueError("max_expanded_papers must be >= 0")
+        if self.max_refs_per_expansion < 1:
+            raise ValueError("max_refs_per_expansion must be >= 1")
         if self.soft_limit < 1:
             raise ValueError("soft_limit must be >= 1")
         if self.max_papers < 1:

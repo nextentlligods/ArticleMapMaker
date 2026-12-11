@@ -226,7 +226,7 @@ class PaperRegistry:
         )
         return self.register_paper(paper)
 
-    def register_reference(self, ref: RawReference) -> str:
+    def register_reference(self, ref: RawReference, hop: int = 1) -> str:
         cid = compute_canonical_id(
             openalex_id=ref.openalex_id,
             doi=ref.doi,
@@ -238,7 +238,7 @@ class PaperRegistry:
         paper = CanonicalPaper(
             canonical_id=cid,
             is_seed=False,
-            hop=1,
+            hop=hop,
             source_files=[],
             title=ref.title or ref.raw_text,
             authors=authors,
@@ -255,6 +255,15 @@ class PaperRegistry:
             local_ref_ids=[ref.ref_id],
         )
         return self.register_paper(paper)
+
+    def lookup_by_openalex_id(self, openalex_id: str) -> Optional[str]:
+        sid = short_openalex_id(openalex_id)
+        if sid and sid in self._idx_oid:
+            return self.resolve(self._idx_oid[sid])
+        return None
+
+    def get_papers(self) -> Dict[str, CanonicalPaper]:
+        return dict(self._papers)
 
     def build_corpus(
         self, seeds: Sequence[ExtractedSeed]

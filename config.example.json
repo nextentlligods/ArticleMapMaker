@@ -1,6 +1,9 @@
 {
   "online_lookup": true,
   "fail_fast": false,
+  "citation_depth": 1,
+  "max_expanded_papers": 500,
+  "max_refs_per_expansion": 50,
   "soft_limit": 20,
   "max_papers": 50,
   "coupling_threshold": 0.05,

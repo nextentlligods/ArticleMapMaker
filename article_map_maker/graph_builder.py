@@ -248,6 +248,7 @@ def assemble_pointer_graph(
     # 5. Serialize normalized papers map with strict pointer invariants
     papers_out: Dict[str, Dict[str, Any]] = {}
     shared_ref_count = 0
+    hop_counts: Counter[int] = Counter()
 
     for cid in sorted(valid_ids):
         p = papers[cid]
@@ -257,10 +258,14 @@ def assemble_pointer_graph(
         if not p.is_seed and len(cited_by_seeds) >= 2:
             shared_ref_count += 1
 
+        hop_val = 0 if p.is_seed else int(p.hop)
+        hop_counts[hop_val] += 1
+        global_cites = int(p.citation_count or 0)
+
         papers_out[cid] = {
             "id": cid,
             "is_seed": bool(p.is_seed),
-            "hop": 0 if p.is_seed else p.hop,
+            "hop": hop_val,
             "source_files": list(p.source_files),
             "label": _make_short_label(p),
             "title": p.title or cid,
@@ -271,13 +276,16 @@ def assemble_pointer_graph(
             "doi": p.doi,
             "arxiv_id": p.arxiv_id,
             "openalex_id": p.openalex_id,
+            "citation_count": global_cites,
+            "in_graph_cited_by_count": len(cited_by_list),
             "concepts": list(p.concepts),
             "cites": cites_list,
             "cited_by": cited_by_list,
             "cited_by_seeds": cited_by_seeds,
             "coupled_with": coupled_map.get(cid, []),
             "metrics": {
-                "citations": int(p.citation_count or 0),
+                "citations": global_cites,
+                "citation_count": global_cites,
                 "degree": int(degree_dict.get(cid, 0)),
                 "in_degree": len(cited_by_list),
                 "out_degree": len(cites_list),
@@ -295,6 +303,9 @@ def assemble_pointer_graph(
             "config": {
                 "online_lookup": config.online_lookup,
                 "fail_fast": config.fail_fast,
+                "citation_depth": config.citation_depth,
+                "max_expanded_papers": config.max_expanded_papers,
+                "max_refs_per_expansion": config.max_refs_per_expansion,
                 "soft_limit": config.soft_limit,
                 "max_papers": config.max_papers,
                 "coupling_threshold": config.coupling_threshold,
@@ -309,6 +320,8 @@ def assemble_pointer_graph(
             "stats": {
                 "total_papers": len(papers_out),
                 "total_seeds": len(ordered_seeds),
+                "max_hop": max(hop_counts.keys()) if hop_counts else 0,
+                "papers_by_hop": {str(h): hop_counts[h] for h in sorted(hop_counts.keys())},
                 "shared_references": shared_ref_count,
                 "direct_citation_edges": direct_edge_count,
                 "seed_to_seed_edges": seed_to_seed_edges,

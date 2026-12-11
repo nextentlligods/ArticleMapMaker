@@ -47,7 +47,9 @@ const GraphAdapter = {
         arxiv_id: p.arxiv_id || null,
         openalex_id: p.openalex_id || null,
         concepts: p.concepts || [],
-        citations: m.citations || 0,
+        citations: p.citation_count ?? m.citations ?? 0,
+        citation_count: p.citation_count ?? m.citations ?? 0,
+        in_graph_cited_by_count: p.in_graph_cited_by_count ?? m.in_degree ?? (p.cited_by ? p.cited_by.length : 0),
         degree: m.degree || 0,
         in_degree: m.in_degree || 0,
         out_degree: m.out_degree || 0,
@@ -210,11 +212,16 @@ const GraphAdapter = {
     const seedNodes = candidateNodes.filter((n) => n.is_seed);
     const nonSeedNodes = candidateNodes.filter((n) => !n.is_seed);
 
-    const scoreNode = (n) =>
-      (n.seed_citation_count || 0) * 1000 +
-      (n.pagerank || 0) * 500 +
-      Math.log10((n.citations || 0) + 1) * 10 +
-      (n.degree || 0) * 0.5;
+    const scoreNode = (n) => {
+      const hopBonus = n.hop === 1 ? 150 : n.hop === 2 ? 40 : 0;
+      return (
+        (n.seed_citation_count || 0) * 1000 +
+        hopBonus +
+        (n.pagerank || 0) * 500 +
+        Math.log10((n.citations || 0) + 1) * 10 +
+        (n.degree || 0) * 0.5
+      );
+    };
 
     nonSeedNodes.sort((a, b) => scoreNode(b) - scoreNode(a));
 

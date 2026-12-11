@@ -10,9 +10,11 @@
 - 📚 **Multi-Document Ingestion:** Feed multiple PDFs (`--pdfs`), scan a folder (`--pdf-dir [--recursive]`), or supply DOI / arXiv IDs (`--doi`, `--arxiv`) — all consolidated into one unified graph.
 - 🔗 **Pointer-by-ID Adjacency JSON (`schema_version: "2.0"`):** Every deduplicated work lives once in `papers[canonical_id]` with direct bidirectional ID-pointer lists (`cites[]`, `cited_by[]`, `cited_by_seeds[]`, `coupled_with[{id, weight}]`) — like C++ pointer-linked structs serialized cleanly for cross-project reuse.
 - 🧩 **Cross-Seed Deduplication & Co-Citation Analysis:** Automatically collapses shared references across seeds (by OpenAlex ID > DOI > normalized title+year), detects seed-to-seed direct citations, and computes fast inverted-index bibliographic coupling.
-- ⚙️ **Configurable Toggles & Two-Tier Limits:**
+- ⚙️ **Configurable Toggles, Citation Depth & Two-Tier Limits:**
+  - `citation_depth: int` (`--depth` / `--citation-depth`, default `1`): control multi-hop expansion depth (`1` = direct references, `2` = references of references, etc.) with `max_expanded_papers` (default `500`) fan-out cap.
   - `online_lookup: bool` (`--online` / `--offline`) — zero network calls in offline mode; MD5-cached OpenAlex batch lookup in online mode.
   - `fail_fast: bool` (`--fail-fast` / `--no-fail-fast`) — choose between immediate abort or warning-and-skip (`meta.failed_inputs`).
+  - Top-level `citation_count` (global citations) and `in_graph_cited_by_count` on every `papers[id]` entry.
   - Data tier: soft warning at `20` inputs, default hard cap at `50` (`--max-papers` overridable), **always exports lossless JSON**.
   - Web viewer tier: client-side view budget (default `300` nodes / `1500` edges) preserving 100% of seeds and top co-cited bridges.
 - 🖥️ **Optional, Generic Static Web Viewer:** Zero domain hardcoding. Launch via `--serve --input <graph.json>` or open `web/index.html` and drag & drop any exported `literature_graph.json`.
@@ -32,8 +34,8 @@
 ### 2. CLI Usage (Pure Data Output by Default)
 
 ```bash
-# Multi-PDF pure JSON output (does NOT launch web browser)
-python run_pipeline.py --pdfs paper_a.pdf paper_b.pdf -o output/survey.json
+# Multi-PDF pure JSON output with 2-hop citation expansion (does NOT launch web browser)
+python run_pipeline.py --pdfs paper_a.pdf paper_b.pdf --depth 2 --max-expanded-papers 300 -o output/survey.json
 
 # Scan a folder of PDFs offline with custom config
 python run_pipeline.py --pdf-dir ./papers --config config.example.json --offline -o output/offline.json

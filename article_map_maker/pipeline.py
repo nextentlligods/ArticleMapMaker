@@ -6,9 +6,9 @@ from typing import Any, Callable, Dict, List, Optional, Sequence, Union
 
 from .config import PipelineConfig
 from .deduplication import PaperRegistry
-from .enrichment import OpenAlexClient
+from .enrichment import OpenAlexClient, short_openalex_id
 from .graph_builder import assemble_pointer_graph
-from .models import ExtractedSeed, SeedInput
+from .models import ExtractedSeed, RawReference, SeedInput
 from .pdf_parser import clean_doi, extract_seed_from_pdf
 
 
@@ -112,6 +112,135 @@ def _extract_single_seed(
     raise ValueError(f"Unsupported SeedInput kind: {seed_input.kind}")
 
 
+def _expand_citation_hops(
+    registry: PaperRegistry,
+    citation_pairs: List[tuple],
+    oa_client: OpenAlexClient,
+    cfg: PipelineConfig,
+    warnings: List[str],
+) -> List[tuple]:
+    """Iteratively expand hop-2..hop-N references via OpenAlex batch ID lookup with budget protection."""
+    if cfg.citation_depth <= 1:
+        return citation_pairs
+
+    if cfg.citation_depth > 2:
+        warnings.append(
+            f"citation_depth={cfg.citation_depth} can grow exponentially; "
+            f"capped by max_expanded_papers={cfg.max_expanded_papers}."
+        )
+    if not cfg.online_lookup:
+        warnings.append(
+            f"citation_depth={cfg.citation_depth} requested with online_lookup=False; "
+            f"only locally cached OpenAlex referenced works will be expanded."
+        )
+
+    pair_set = set(citation_pairs)
+    all_pairs = list(citation_pairs)
+    expanded_total = 0
+
+    for current_hop in range(1, cfg.citation_depth):
+        next_hop = current_hop + 1
+        current_papers = registry.get_papers()
+
+        # Prioritize frontier papers with highest global citation_count and deterministic ID tie-break
+        frontier = [
+            p
+            for p in current_papers.values()
+            if p.hop == current_hop and p.referenced_works
+        ]
+        if not frontier:
+            break
+
+        frontier.sort(key=lambda p: (-int(p.citation_count or 0), p.canonical_id))
+
+        pending_links: List[tuple] = []
+        ids_to_fetch: List[str] = []
+        ids_to_fetch_set = set()
+        cap_hit = False
+
+        for src_paper in frontier:
+            src_cid = registry.resolve(src_paper.canonical_id)
+            ref_slice = src_paper.referenced_works[: cfg.max_refs_per_expansion]
+            for rw in ref_slice:
+                rw_short = short_openalex_id(rw)
+                if not rw_short:
+                    continue
+
+                existing_cid = registry.lookup_by_openalex_id(rw_short)
+                if existing_cid:
+                    if existing_cid != src_cid and (src_cid, existing_cid) not in pair_set:
+                        pair_set.add((src_cid, existing_cid))
+                        all_pairs.append((src_cid, existing_cid))
+                    continue
+
+                if rw_short not in ids_to_fetch_set:
+                    if expanded_total + len(ids_to_fetch) >= cfg.max_expanded_papers:
+                        cap_hit = True
+                        continue
+                    ids_to_fetch_set.add(rw_short)
+                    ids_to_fetch.append(rw_short)
+
+                pending_links.append((src_cid, rw_short))
+
+        if not ids_to_fetch:
+            if cap_hit:
+                warnings.append(
+                    f"Reached max_expanded_papers cap ({cfg.max_expanded_papers}) during hop-{next_hop} expansion."
+                )
+            break
+
+        hydrated = oa_client.fetch_batch_by_openalex_ids(ids_to_fetch)
+        short_to_cid: Dict[str, str] = {}
+
+        for idx, sid in enumerate(ids_to_fetch, 1):
+            info = hydrated.get(sid)
+            if not info:
+                continue
+            ref_obj = RawReference(
+                ref_id=idx,
+                raw_text=info.get("title") or sid,
+                authors=info.get("authors_text") or "",
+                title=info.get("title") or sid,
+                venue=info.get("venue") or "",
+                year=info.get("year"),
+                doi=info.get("doi"),
+                openalex_id=info.get("openalex_id") or f"https://openalex.org/{sid}",
+                citation_count=int(info.get("citation_count") or 0),
+                referenced_works=list(info.get("referenced_works") or []),
+                concepts=list(info.get("concepts") or []),
+            )
+            new_cid = registry.register_reference(ref_obj, hop=next_hop)
+            short_to_cid[sid] = new_cid
+            expanded_total += 1
+
+        for src_cid, rw_short in pending_links:
+            tgt_cid = short_to_cid.get(rw_short) or registry.lookup_by_openalex_id(rw_short)
+            if not tgt_cid:
+                continue
+            r_src = registry.resolve(src_cid)
+            r_tgt = registry.resolve(tgt_cid)
+            if r_src != r_tgt and (r_src, r_tgt) not in pair_set:
+                pair_set.add((r_src, r_tgt))
+                all_pairs.append((r_src, r_tgt))
+
+        if cap_hit:
+            warnings.append(
+                f"Reached max_expanded_papers cap ({cfg.max_expanded_papers}) during hop-{next_hop} expansion."
+            )
+            break
+
+    # Final pass: resolve any aliases introduced during multi-hop merges
+    resolved_pairs: List[tuple] = []
+    seen_final = set()
+    for s, t in all_pairs:
+        rs = registry.resolve(s)
+        rt = registry.resolve(t)
+        if rs != rt and (rs, rt) not in seen_final:
+            seen_final.add((rs, rt))
+            resolved_pairs.append((rs, rt))
+    return resolved_pairs
+
+
 def build_literature_graph(
     inputs: Sequence[Union[SeedInput, str]],
     config: Optional[PipelineConfig] = None,
@@ -170,15 +299,26 @@ def build_literature_graph(
     # Batch enrich references across all successfully extracted seeds
     oa_client.enrich_references_across_seeds(extracted_seeds)
 
-    # Consolidate cross-seed entities
+    # Consolidate cross-seed entities (Hop 0 + Hop 1)
     registry = PaperRegistry()
-    papers, seed_ids, seed_to_ref_pairs = registry.build_corpus(extracted_seeds)
+    _, seed_ids, citation_pairs = registry.build_corpus(extracted_seeds)
+
+    # Optional multi-hop expansion (Hop 2 .. Hop citation_depth)
+    citation_pairs = _expand_citation_hops(
+        registry=registry,
+        citation_pairs=citation_pairs,
+        oa_client=oa_client,
+        cfg=cfg,
+        warnings=warnings,
+    )
+    papers = registry.get_papers()
+    seed_ids = list(dict.fromkeys(registry.resolve(sid) for sid in seed_ids))
 
     # Assemble normalized v2.0 Pointer-by-ID JSON
     graph_doc = assemble_pointer_graph(
         papers=papers,
         seed_ids=seed_ids,
-        seed_to_ref_pairs=seed_to_ref_pairs,
+        seed_to_ref_pairs=citation_pairs,
         config=cfg,
         input_count=len(seed_inputs),
         succeeded_inputs=len(extracted_seeds),
