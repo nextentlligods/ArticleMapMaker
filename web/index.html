@@ -2,58 +2,88 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Citation Network Visualizer | Phonon Database Paper</title>
+  <title>ArticleMapMaker | Literature Citation Graph Viewer</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="css/style.css">
-  <!-- D3.js v7 CDN with fallback -->
   <script src="https://d3js.org/d3.v7.min.js"></script>
 </head>
 <body class="dark-theme">
   <header class="app-header">
     <div class="header-left">
-      <h1 class="logo">PhononCiteNet</h1>
-      <span class="badge">ChemRxiv 2026 Preprint</span>
+      <h1 class="logo">ArticleMapMaker</h1>
+      <span class="badge" id="dataset-badge">Loading...</span>
     </div>
     <div class="header-center">
       <div class="view-switch">
-        <button id="btn-force" class="active">Force Network (Connected Papers)</button>
-        <button id="btn-timeline">Chronological (Litmaps)</button>
+        <button id="btn-force" class="active">Force Network</button>
+        <button id="btn-timeline">Chronological Timeline</button>
       </div>
     </div>
     <div class="header-right">
-      <input type="text" id="search-input" placeholder="Search author, title, topic...">
+      <input type="file" id="file-input" accept=".json,application/json" style="display:none">
+      <button id="btn-load-json" title="Load any exported literature_graph.json">Load JSON</button>
+      <input type="text" id="search-input" placeholder="Search title, author, concept, DOI...">
       <button id="btn-export-svg" title="Export SVG">Export SVG</button>
       <button id="btn-reset" title="Reset View">Reset</button>
     </div>
   </header>
 
   <main class="main-container">
-    <div class="viz-wrapper">
+    <div class="viz-wrapper" id="drop-zone">
       <svg id="viz-svg"></svg>
+
+      <div class="drop-overlay hidden" id="drop-overlay">
+        <div class="drop-card">
+          <h3>Drop literature_graph.json here</h3>
+          <p>Supports Schema v2.0 Pointer-by-ID JSON and legacy v1.0 graphs.</p>
+        </div>
+      </div>
+
+      <div class="empty-canvas-prompt hidden" id="empty-canvas-prompt">
+        <div class="drop-card">
+          <h2>Generic Literature Graph Viewer</h2>
+          <p>No dataset mounted. Drag &amp; drop any exported <code>literature_graph.json</code> here, or click below to load a file.</p>
+          <button id="btn-empty-load" class="primary-btn">Select JSON File</button>
+        </div>
+      </div>
+
       <div class="legend-panel" id="legend-panel"></div>
+
       <div class="controls-overlay">
+        <div class="control-row">
+          <label for="select-seed">Seed Scope:</label>
+          <select id="select-seed">
+            <option value="all">All Seeds (Unified)</option>
+          </select>
+        </div>
+        <label><input type="checkbox" id="chk-shared"> Shared Refs Only (Cited by 2+ Seeds)</label>
         <label><input type="checkbox" id="chk-coupling" checked> Bibliographic Coupling</label>
         <label><input type="checkbox" id="chk-direct" checked> Direct Inter-Citations</label>
         <div class="slider-row">
-          <span>Min Year: <b id="lbl-year">1960</b></span>
-          <input type="range" id="slider-year" min="1960" max="2026" value="1960">
+          <span>Min Year: <b id="lbl-year">1950</b></span>
+          <input type="range" id="slider-year" min="1950" max="2026" value="1950">
+        </div>
+        <div class="slider-row">
+          <span>View Budget: <b id="lbl-max-nodes">300</b> nodes</span>
+          <input type="range" id="slider-max-nodes" min="50" max="800" step="25" value="300">
         </div>
       </div>
     </div>
 
     <aside class="sidebar" id="sidebar">
       <div class="sidebar-empty-state" id="sidebar-empty">
-        <p>Click on any paper node to inspect its citation relationships, references, and external metadata.</p>
+        <p>Click any node to inspect its citation pointers (<code>cites</code> / <code>cited_by</code>), seed co-citations, and metadata.</p>
       </div>
       <div class="sidebar-content hidden" id="sidebar-content">
         <button class="close-btn" id="btn-close-sidebar">&times;</button>
-        <div class="paper-hop-badge" id="paper-hop">Hop 1 Reference</div>
+        <div class="paper-hop-badge" id="paper-hop">Reference</div>
         <h2 id="paper-title">Paper Title</h2>
         <div class="meta-row">
           <span id="paper-authors" class="authors"></span>
           <span id="paper-venue" class="venue"></span>
           <span id="paper-year" class="year"></span>
         </div>
+        <div class="concepts-row" id="paper-concepts"></div>
         <div class="stats-grid">
           <div class="stat-card">
             <div class="stat-val" id="paper-cites">0</div>
@@ -61,21 +91,22 @@
           </div>
           <div class="stat-card">
             <div class="stat-val" id="paper-degree">0</div>
-            <div class="stat-lbl">Network Connections</div>
+            <div class="stat-lbl">Graph Connections</div>
           </div>
         </div>
         <div class="actions-row">
-          <a id="link-doi" href="#" target="_blank" class="btn-link">View DOI / Publisher</a>
+          <a id="link-doi" href="#" target="_blank" class="btn-link">View DOI</a>
           <a id="link-scholar" href="#" target="_blank" class="btn-link secondary">Google Scholar</a>
         </div>
         <div class="relations-section">
-          <h3>Connected in this Graph</h3>
+          <h3>Connected Papers in Graph</h3>
           <ul id="relations-list"></ul>
         </div>
       </div>
     </aside>
   </main>
 
+  <script src="js/graph_adapter.js"></script>
   <script src="js/sidebar.js"></script>
   <script src="js/network_view.js"></script>
   <script src="js/timeline_view.js"></script>

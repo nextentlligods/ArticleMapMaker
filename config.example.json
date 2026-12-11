@@ -1,0 +1,14 @@
+{
+  "online_lookup": true,
+  "fail_fast": false,
+  "soft_limit": 20,
+  "max_papers": 50,
+  "coupling_threshold": 0.05,
+  "max_coupled_per_paper": 20,
+  "cache_dir": "data/cache",
+  "output_path": "output/literature_graph.json",
+  "request_delay_sec": 0.05,
+  "openalex_batch_size": 50,
+  "web_max_nodes": 300,
+  "web_max_edges": 1500
+}
